@@ -1,0 +1,211 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ivory: #faf6f0;
+  --color-cream: #f1e8dc;
+  --color-champagne: #d8c3a5;
+  --color-blush: #e9c9c3;
+  --color-moss: #6e6b45;
+  --color-gold: #b08d57;
+  /* Vàng đậm: dùng cho chữ nhỏ trên nền ngà (tương phản ≥ 4.5:1) */
+  --color-gold-deep: #8a6a3a;
+  --color-gold-light: #d4b483;
+  --color-espresso: #1c1511;
+  --color-espresso-2: #2a211b;
+  --color-ink: #2e2621;
+  --color-ink-soft: #5e534b;
+  --color-ivory-dark: #f3ebdd;
+
+  --font-script: 'Great Vibes', cursive;
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Be Vietnam Pro', system-ui, sans-serif;
+
+  --ease-elegant: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --animate-kenburns: kenburns 24s var(--ease-elegant) both;
+  --animate-spin-slow: disc-spin 7s linear infinite;
+  --animate-marquee: marquee var(--marquee-duration, 60s) linear infinite;
+  --animate-cue: cue 2.4s var(--ease-elegant) infinite;
+
+  @keyframes kenburns {
+    from { transform: scale(1); }
+    to { transform: scale(1.08); }
+  }
+  @keyframes disc-spin {
+    to { transform: rotate(360deg); }
+  }
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  @keyframes cue {
+    0% { transform: translateY(-100%); }
+    100% { transform: translateY(220%); }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+  body {
+    background: var(--color-ivory);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  @media (min-width: 768px) {
+    body { font-size: 17px; }
+  }
+  ::selection { background: var(--color-blush); color: var(--color-ink); }
+  section[id] { scroll-margin-top: 4rem; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--color-gold); outline-offset: 3px; }
+
+  /* Vân giấy rất nhẹ phủ toàn trang — tạo cảm giác chất liệu thiệp in. */
+  body::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    pointer-events: none;
+    opacity: 0.05;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.27 0 0 0 0 0.18 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+
+/* Nhãn nhỏ viết HOA, giãn chữ — chừa đủ dòng cho dấu tiếng Việt. */
+@utility eyebrow {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  line-height: 2;
+}
+
+/* Khung vòm cung: nửa trên bo tròn hoàn toàn, lấy cảm hứng từ cửa vòm trong bộ ảnh Amory. */
+@utility arch {
+  border-radius: 9999px 9999px 0 0;
+}
+
+@layer components {
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    padding: 0.7rem 1.6rem;
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.26em;
+    text-transform: uppercase;
+    transition: background-color 0.4s var(--ease-elegant), color 0.4s var(--ease-elegant), border-color 0.4s var(--ease-elegant);
+  }
+  .btn-solid {
+    background: var(--color-espresso);
+    color: var(--color-ivory-dark);
+  }
+  .btn-solid:hover { background: var(--color-gold-deep); }
+  .btn-outline {
+    border: 1px solid color-mix(in srgb, currentColor 45%, transparent);
+  }
+  .btn-outline:hover { border-color: var(--color-gold); color: var(--color-gold-deep); }
+  .btn[aria-disabled='true'],
+  .btn:disabled {
+    opacity: 0.45;
+    pointer-events: none;
+  }
+
+  .field {
+    width: 100%;
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid var(--color-champagne);
+    padding: 0.6rem 0.1rem;
+    font-weight: 400;
+    color: var(--color-ink);
+    border-radius: 0;
+    transition: border-color 0.3s;
+  }
+  .field::placeholder { color: color-mix(in srgb, var(--color-ink-soft) 70%, transparent); }
+  .field:focus { outline: none; border-bottom-color: var(--color-gold-deep); }
+
+  /* Ô thông tin chưa điền */
+  .missing {
+    font-family: var(--font-sans);
+    font-size: min(0.85em, 0.85rem);
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: 0;
+    text-transform: none;
+    opacity: 0.75;
+  }
+  .missing-dev {
+    background: #fff1a6;
+    color: #5c4700;
+    outline: 1px dashed #c99a00;
+    padding: 0 0.35em;
+    border-radius: 3px;
+    opacity: 1;
+  }
+
+  /* Con dấu sáp trên bìa thiệp */
+  .seal {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 88px;
+    height: 88px;
+    border-radius: 48% 52% 50% 50% / 51% 47% 53% 49%;
+    background: radial-gradient(circle at 35% 30%, #e6cc9c 0%, #b8935a 45%, #7f6033 100%);
+    box-shadow:
+      0 14px 28px -10px rgb(80 55 20 / 0.6),
+      inset 0 2px 3px rgb(255 255 255 / 0.35),
+      inset 0 -4px 8px rgb(60 40 10 / 0.35);
+    font-family: var(--font-serif);
+    font-weight: 600;
+    font-size: 1.3rem;
+    letter-spacing: 0.06em;
+    color: #5b431f;
+    text-shadow: 0 1px 0 rgb(255 240 210 / 0.5);
+    transition: transform 0.5s var(--ease-elegant);
+  }
+  .seal::before {
+    content: '';
+    position: absolute;
+    inset: 8px;
+    border-radius: 50%;
+    border: 1px solid rgb(255 240 210 / 0.5);
+  }
+  .seal:hover { transform: scale(1.05) rotate(-3deg); }
+  @media (prefers-reduced-motion: no-preference) {
+    .seal::after {
+      content: '';
+      position: absolute;
+      inset: -6px;
+      border-radius: 50%;
+      border: 1px solid var(--color-gold);
+      animation: seal-pulse 2.6s var(--ease-elegant) infinite;
+    }
+  }
+  @keyframes seal-pulse {
+    0% { transform: scale(0.92); opacity: 0.8; }
+    100% { transform: scale(1.35); opacity: 0; }
+  }
+
+  .fade-x {
+    mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+  }
+}
