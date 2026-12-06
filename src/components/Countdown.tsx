@@ -31,14 +31,22 @@ export function Countdown() {
         ];
 
   return (
-    <section ref={ref} id="dem-nguoc" className="relative isolate overflow-hidden bg-espresso py-32 text-ivory-dark md:py-44">
+    <section ref={ref} id="dem-nguoc" className="relative isolate overflow-hidden bg-espresso py-32 text-ivory-dark md:flex md:min-h-svh md:items-center md:py-28">
       <motion.div aria-hidden style={{ y: reduce ? 0 : y }} className="absolute inset-x-0 -top-[14%] -bottom-[14%] -z-10">
-        <Photo k="HIE02963" sizes="100vw" className="h-full w-full" position="50% 42%" alt="" />
+        {/* Điện thoại: ảnh phủ kín khung. Máy tính: làm nền mờ cho ảnh rõ nét bên dưới. */}
+        <Photo k="HIE02963" sizes="100vw" className="h-full w-full md:scale-110 md:blur-xl" position="50% 42%" alt="" />
       </motion.div>
+      {/* Máy tính: ảnh dọc giữ nguyên tỉ lệ ở giữa để thấy trọn cô dâu chú rể, hai mép mờ dần vào nền */}
+      <div
+        aria-hidden
+        className="absolute -top-[10%] bottom-0 left-1/2 -z-10 hidden aspect-[2/3] -translate-x-1/2 [mask-image:linear-gradient(to_right,transparent,black_22%,black_78%,transparent)] md:block"
+      >
+        <Photo k="HIE02963" sizes="(min-width: 768px) 800px, 1px" className="h-full w-full" alt="" />
+      </div>
       <div aria-hidden className="absolute inset-0 -z-10 bg-espresso/65" />
       <div aria-hidden className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_center,transparent_30%,rgb(28_21_17/0.7)_100%)]" />
 
-      <Reveal className="mx-auto max-w-3xl px-6 text-center">
+      <Reveal className="mx-auto w-full max-w-3xl px-6 text-center">
         <p className="eyebrow text-gold-light">{passed ? 'Ngày hạnh phúc' : 'Chỉ còn'}</p>
         {passed ? (
           <p className="mt-6 font-serif text-[2.2rem] leading-snug italic md:text-5xl">Cảm ơn quý khách đã đến chung vui</p>
