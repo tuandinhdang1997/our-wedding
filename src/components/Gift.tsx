@@ -1,32 +1,8 @@
 import { AnimatePresence, motion } from 'framer-motion';
 import { useState } from 'react';
 import { hasGifts, wedding, type GiftAccount } from '../config/wedding';
+import { copy, qrUrl } from '../lib/gift';
 import { Fill, Reveal, SectionHeading, ease } from './ui';
-
-function qrUrl(g: GiftAccount) {
-  if (g.qrImage) return g.qrImage;
-  if (g.vietqrBankId && g.accountNumber) {
-    const q = g.accountName ? `?accountName=${encodeURIComponent(g.accountName)}` : '';
-    return `https://img.vietqr.io/image/${encodeURIComponent(g.vietqrBankId)}-${encodeURIComponent(g.accountNumber)}-qr_only.png${q}`;
-  }
-  return '';
-}
-
-async function copy(text: string) {
-  try {
-    await navigator.clipboard.writeText(text);
-  } catch {
-    // Trình duyệt trong Zalo/Messenger đôi khi chặn clipboard API
-    const ta = document.createElement('textarea');
-    ta.value = text;
-    ta.style.position = 'fixed';
-    ta.style.opacity = '0';
-    document.body.appendChild(ta);
-    ta.select();
-    document.execCommand('copy');
-    ta.remove();
-  }
-}
 
 function GiftCard({ g }: { g: GiftAccount }) {
   const [copied, setCopied] = useState(false);

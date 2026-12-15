@@ -19,6 +19,23 @@ Mở http://localhost:5173. Ở chế độ này, các ô chưa có thông tin �
 
 Thử link mời có tên khách: http://localhost:5173/?to=Anh+Nam+và+Gia+đình
 
+### Hai bản giao diện
+
+| Địa chỉ | Giao diện | Mã nguồn |
+|---|---|---|
+| `/` | Tông nâu vàng, bìa hai cánh cửa | `src/App.tsx`, `src/components/` |
+| `/vow/` | Phù điêu trắng, khung oval, phong bì, tờ lịch | `src/vow/` |
+
+Cả hai dùng chung `src/config/wedding.ts` (tên, ngày giờ, địa điểm, tài khoản, nhạc). Ảnh và lời văn riêng của bản `/vow/` nằm trong `src/config/vow.ts`.
+
+**Link riêng cho từng khách ở bản `/vow/`:** mở https://tuandinhdang1997.github.io/our-wedding/vow/#tao-link, dán danh sách tên rồi sao chép. Kiểu `?to=Anh+Nam` cũng dùng được.
+
+Bản `/vow/` có hai bố cục: máy tính (từ 900px) tràn hết chiều ngang, điện thoại xếp dọc. Ảnh ngang cho máy tính được cắt từ ảnh gốc theo `src/data/wide.json`; sửa file đó rồi chạy `npm run images:wide`.
+
+Hiệu ứng động: bồ câu cắp tà voan (`src/vow/doves/`, đổi nhịp hoặc tắt ở `doves.every` trong `src/config/vow.ts`) và cặp chibi cúi chào ở cuối trang (`src/vow/Chibi.tsx`, nhịp ở các keyframes `ch-*` trong `src/vow/vow.css`).
+
+Hoa văn (khung, con dấu, hoa giấy, viền ren) được vẽ bằng mã trong `scripts/ornaments/`; chạy `npm run ornaments` để tạo lại.
+
 ## 2. Điền thông tin
 
 Mọi nội dung nằm trong **một file duy nhất**: [`src/config/wedding.ts`](src/config/wedding.ts). Ô nào để trống `''` sẽ hiện thành `[CẦN ĐIỀN: …]` trên trang.
@@ -55,7 +72,7 @@ Khi có phản hồi, Google Sheet tự tạo hai trang tính:
 
 ## 4. Đưa lên mạng
 
-**Đang dùng: GitHub Pages** — trang ở https://tuandinhdang1997.github.io/our-wedding/
+**Đang dùng: GitHub Pages** — bản mới ở https://tuandinhdang1997.github.io/our-wedding/vow/, bản cũ ở https://tuandinhdang1997.github.io/our-wedding/
 
 Sau khi sửa nội dung, chạy:
 

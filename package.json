@@ -8,13 +8,21 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "images": "node scripts/optimize-images.mjs",
+    "images:wide": "node scripts/wide-crops.mjs",
     "audio": "node scripts/prepare-audio.mjs",
+    "ornaments": "node scripts/ornaments/make.mjs",
     "deploy": "node scripts/deploy.mjs"
   },
   "dependencies": {
     "@fontsource/be-vietnam-pro": "^5.3.0",
+    "@fontsource/cormorant": "^5.3.1",
     "@fontsource/cormorant-garamond": "^5.3.0",
     "@fontsource/great-vibes": "^5.3.0",
+    "@fontsource/lora": "^5.3.1",
+    "@fontsource/monsieur-la-doulaise": "^5.3.1",
+    "@fontsource/oranienbaum": "^5.3.1",
+    "@fontsource/pinyon-script": "^5.3.1",
+    "@fontsource/prata": "^5.3.1",
     "framer-motion": "^14.14.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
