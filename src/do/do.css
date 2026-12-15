@@ -1,0 +1,674 @@
+/* Trang /do (bản đỏ rượu). Dùng chung nền tảng với vow.css, file này nạp sau để ghi đè.
+   Biến --k = 1px trên khung thiết kế rộng 420. Máy tính: một cột 420px ở giữa, nền trắng hai bên. */
+@font-face {
+  font-family: 'Ecatherina';
+  src: url('/do/font/ecatherina.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'British Green';
+  src: url('/do/font/british.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Desirable';
+  src: url('/do/font/desirable.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Hoa Tay';
+  src: url('/do/font/hoatay.woff2') format('woff2');
+  font-display: swap;
+}
+:root {
+  --wine: #7b1212;
+  --k: calc(min(100vw, 420px) / 420);
+}
+html {
+  background: #fff;
+}
+.rd {
+  width: calc(var(--k) * 420) !important;
+  overflow: hidden;
+  box-shadow: none;
+  color: var(--wine);
+  background-size: calc(var(--k) * 420) auto;
+  font-size: calc(var(--k) * 13);
+  line-height: 1.3;
+}
+.rd .ec {
+  font-family: 'Ecatherina', cursive;
+  line-height: 1.75;
+  white-space: nowrap;
+}
+.rd .bg {
+  font-family: 'British Green', serif;
+  line-height: 1.25;
+}
+.rd .de {
+  font-family: 'Desirable', cursive;
+}
+.rd .ht {
+  font-family: 'Hoa Tay', cursive;
+}
+.rd .up {
+  text-transform: uppercase;
+}
+.rd .a {
+  transform: translateY(24px);
+}
+.rd .a.left {
+  transform: translateX(-30px);
+}
+.rd .a.right {
+  transform: translateX(30px);
+}
+.rd .a.spin-l {
+  transform: rotate(-60deg);
+  transform-origin: left bottom;
+}
+.rd .a.spin-r {
+  transform: rotate(60deg);
+  transform-origin: right bottom;
+}
+.rd .a.pull {
+  transform: translateY(45%);
+}
+.rd .a.pull,
+.rd .a.spin-l,
+.rd .a.spin-r {
+  transition-duration: 1s, 1.6s;
+}
+.rd .a.in {
+  transform: none;
+}
+.beat {
+  animation: pulse 2.4s ease-in-out infinite;
+}
+.do-frame {
+  left: 0;
+  top: 0;
+  width: calc(var(--k) * 420);
+}
+
+/* 1. Phong bì mở ra */
+.do-open {
+  height: calc(var(--k) * 757);
+}
+.do-st {
+  position: absolute;
+  inset: 0 0 auto;
+  width: calc(var(--k) * 420);
+  height: calc(var(--k) * 590);
+}
+.do-card p {
+  left: 0;
+  width: 100%;
+  text-align: center;
+}
+.do-card p i {
+  display: inline-block;
+  width: 1px;
+  height: 0.8em;
+  margin: 0 0.3em 0 0.3em;
+  background: currentColor;
+  opacity: 0.6;
+}
+.do-strip {
+  background: #fff;
+  rotate: -11deg;
+  filter: drop-shadow(calc(var(--k) * 1) calc(var(--k) * 6) calc(var(--k) * 4) rgb(0 0 0 / 0.35));
+}
+/* Thiệp và ảnh trượt lên từ trong phong bì */
+.rise {
+  animation: rise 1.7s 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+}
+.r2 {
+  animation-delay: 0.6s;
+}
+.r3 {
+  animation-delay: 0.15s;
+}
+@keyframes rise {
+  from {
+    transform: translateY(calc(var(--k) * 150));
+    opacity: 0;
+  }
+}
+.do-begin {
+  position: absolute;
+  inset: calc(var(--k) * 609) calc(var(--k) * 16) auto 0;
+  text-align: center;
+}
+.do-bi {
+  font-size: calc(var(--k) * 22);
+}
+.do-cd {
+  display: flex;
+  justify-content: center;
+  font-size: calc(var(--k) * 30);
+  line-height: 1.5 !important;
+}
+.do-cd span {
+  position: relative;
+  width: calc(var(--k) * 68);
+}
+.do-cd span + span::before {
+  content: ':';
+  position: absolute;
+  left: -0.12em;
+  font-family: 'Lora', serif;
+  font-size: 0.6em;
+  top: 0.35em;
+}
+.do-cd small {
+  display: block;
+  font: 400 calc(var(--k) * 9.5)/1.4 'Lora', serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+
+/* 2. Ảnh mở đầu */
+.do-hero {
+  height: calc(var(--k) * 591);
+}
+.do-hero-sh {
+  background: linear-gradient(transparent 52%, rgb(12 8 6 / 0.82));
+}
+.do-hero-t {
+  position: absolute;
+  inset: calc(var(--k) * 440) calc(var(--k) * 12) auto 0;
+  color: #fff;
+  text-align: center;
+  text-shadow: 0 0 calc(var(--k) * 14) rgb(0 0 0 / 0.5);
+}
+.do-hero-t > span:not(.sr) {
+  display: block;
+}
+.do-hero-t .bg {
+  font-size: calc(var(--k) * 28);
+}
+.do-hero-t .ec {
+  margin-top: calc(var(--k) * -17);
+  font-size: calc(var(--k) * 36);
+}
+
+/* 3. Thiệp mời */
+.do-inv-b {
+  position: relative;
+  width: calc(var(--k) * 420);
+  height: calc(var(--k) * 939);
+}
+.do-fam {
+  position: absolute;
+  inset: calc(var(--k) * 71) 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: calc(var(--k) * 24);
+  font-size: calc(var(--k) * 12.4);
+  line-height: 1.55;
+}
+.do-fam div:first-child {
+  text-align: right;
+}
+.do-fam b {
+  display: block;
+  margin-bottom: calc(var(--k) * 2);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.do-fam span {
+  display: block;
+  white-space: nowrap;
+}
+.do-req {
+  position: absolute;
+  inset: calc(var(--k) * 152) 0 auto;
+  text-align: center;
+  text-transform: uppercase;
+}
+.do-req b {
+  font-weight: 600;
+}
+.do-date {
+  position: absolute;
+  inset: calc(var(--k) * 494) 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: calc(var(--k) * 14);
+  text-transform: uppercase;
+}
+.do-date span {
+  width: calc(var(--k) * 72);
+  padding: calc(var(--k) * 4) 0;
+  border: solid currentColor;
+  border-width: 1px 0;
+  text-align: center;
+  white-space: nowrap;
+}
+.do-date b {
+  font-size: calc(var(--k) * 37);
+}
+.do-place {
+  position: absolute;
+  inset: calc(var(--k) * 577) calc(var(--k) * 70) auto;
+  text-align: center;
+}
+.do-place b {
+  display: block;
+  font-size: calc(var(--k) * 12.4);
+  font-weight: 600;
+  line-height: 1.35;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+.do-place span {
+  display: block;
+  margin-top: calc(var(--k) * 3);
+  padding: 0 calc(var(--k) * 26);
+  font-size: calc(var(--k) * 11.4);
+  text-wrap: balance;
+}
+.do-place a {
+  display: inline-block;
+  margin-top: calc(var(--k) * 7);
+  color: inherit;
+  font-size: calc(var(--k) * 12.4);
+  font-weight: 600;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.do-place a img {
+  position: static;
+  display: block;
+  width: calc(var(--k) * 21);
+  margin: 0 auto calc(var(--k) * 2);
+}
+
+/* 4. Where love begins */
+.do-where {
+  height: calc(var(--k) * 309);
+}
+.do-where-sh {
+  background: linear-gradient(rgb(20 14 10 / 0.7), transparent 62%);
+}
+.do-where h2 {
+  position: absolute;
+  inset: calc(var(--k) * 33) 0 auto;
+  color: #fff;
+}
+.do-where h2 span {
+  display: block;
+}
+.do-where .de {
+  padding-left: calc(var(--k) * 106);
+  font-size: calc(var(--k) * 37.7);
+  line-height: 1.6;
+}
+.do-where .bg {
+  margin-top: calc(var(--k) * -2);
+  padding-left: calc(var(--k) * 170);
+  font-size: calc(var(--k) * 22);
+}
+
+/* 5. Timeline */
+.do-time-b {
+  position: relative;
+  width: calc(var(--k) * 420);
+  height: calc(var(--k) * 773);
+}
+.do-line {
+  position: absolute;
+  left: calc(var(--k) * 213);
+  top: calc(var(--k) * 143);
+  width: 2px;
+  height: calc(var(--k) * 404);
+  background: var(--wine);
+}
+.do-tl {
+  position: absolute;
+  inset-inline: 0;
+  height: calc(var(--k) * 50);
+  font-size: calc(var(--k) * 14);
+}
+.do-tl > img:first-child {
+  top: 50%;
+  translate: 0 -50%;
+  filter: brightness(0) saturate(100%) invert(13%) sepia(69%) saturate(3900%) hue-rotate(352deg) brightness(82%);
+}
+.do-tl.l > img:first-child {
+  right: calc(var(--k) * 228);
+}
+.do-tl.r > img:first-child {
+  left: calc(var(--k) * 234);
+}
+.do-dot {
+  left: calc(var(--k) * 208);
+  top: 50%;
+  width: calc(var(--k) * 12);
+  margin-top: calc(var(--k) * -6);
+}
+.do-tl p {
+  position: absolute;
+  top: 50%;
+  translate: 0 -50%;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+.do-tl b {
+  display: block;
+  font-weight: 600;
+}
+.do-tl.l p {
+  left: calc(var(--k) * 233);
+}
+.do-tl.r p {
+  right: calc(var(--k) * 232);
+  text-align: right;
+}
+.do-dots {
+  position: absolute;
+  inset: calc(var(--k) * 658) 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: calc(var(--k) * 6);
+}
+.do-dots i {
+  width: calc(var(--k) * 47);
+  height: calc(var(--k) * 47);
+  border-radius: 50%;
+}
+.do-time-2 {
+  height: calc(var(--k) * 591);
+}
+
+/* 6. Save the date, chuyện tình */
+.do-save,
+.do-us {
+  position: relative;
+  width: calc(var(--k) * 420);
+}
+.do-save {
+  height: calc(var(--k) * 640);
+}
+.do-us {
+  height: calc(var(--k) * 837);
+}
+.do-week {
+  position: absolute;
+  inset: calc(var(--k) * 139) calc(var(--k) * 26) auto;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  font-size: calc(var(--k) * 14);
+}
+.do-week span {
+  position: relative;
+}
+.do-week b {
+  position: relative;
+  display: block;
+  margin-top: calc(var(--k) * 9);
+}
+.do-week img {
+  left: 50%;
+  top: calc(var(--k) * 24);
+  width: calc(var(--k) * 33);
+  height: calc(var(--k) * 66);
+  object-fit: cover;
+  object-position: top;
+  margin-left: calc(var(--k) * -16.5);
+}
+.do-mini {
+  padding: calc(var(--k) * 5);
+  background: #fff;
+  box-shadow: calc(var(--k) * 1) calc(var(--k) * 4) calc(var(--k) * 8) rgb(0 0 0 / 0.26);
+}
+.do-mini .im {
+  width: 100%;
+  height: 100%;
+}
+.do-who {
+  text-align: center;
+}
+.do-who span {
+  display: block;
+  white-space: nowrap;
+}
+.do-who .ht {
+  font-size: calc(var(--k) * 34);
+  line-height: 1.3;
+}
+.do-who .bg {
+  margin-top: calc(var(--k) * -6);
+  font-size: calc(var(--k) * 24);
+  text-transform: uppercase;
+}
+
+/* 7. Album */
+.sl {
+  position: relative;
+}
+.sl-t {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.sl-t::-webkit-scrollbar,
+.sl-s::-webkit-scrollbar {
+  display: none;
+}
+.sl-t .im {
+  flex: none;
+  width: calc(var(--k) * 420);
+  height: calc(var(--k) * 616);
+  scroll-snap-align: center;
+  cursor: pointer;
+}
+.sl-a {
+  position: absolute;
+  top: calc(var(--k) * 270);
+  width: calc(var(--k) * 46);
+  height: calc(var(--k) * 70);
+  color: #fff;
+  font-size: calc(var(--k) * 46);
+  line-height: 1;
+  text-shadow: 0 0 calc(var(--k) * 10) rgb(0 0 0 / 0.8);
+}
+.sl-a.p {
+  left: 0;
+}
+.sl-a.n {
+  right: 0;
+}
+.sl-s {
+  position: relative;
+  display: flex;
+  gap: calc(var(--k) * 10);
+  overflow-x: auto;
+  padding: calc(var(--k) * 15) 0 calc(var(--k) * 4);
+  scrollbar-width: none;
+}
+.sl-s button {
+  flex: none;
+  width: calc(var(--k) * 80);
+  height: calc(var(--k) * 80);
+  opacity: 0.85;
+  transition: opacity 0.3s;
+}
+.sl-s .on {
+  opacity: 1;
+}
+.sl-s .im {
+  width: 100%;
+  height: 100%;
+}
+/* 8. Xác nhận */
+.do-form {
+  height: calc(var(--k) * 555);
+  width: calc(var(--k) * 420);
+  padding: calc(var(--k) * 39) calc(var(--k) * 24) calc(var(--k) * 30) calc(var(--k) * 29);
+}
+.do-ask {
+  margin-bottom: calc(var(--k) * 32);
+  text-align: center;
+  font-size: calc(var(--k) * 14.67);
+  line-height: 1.5;
+}
+.do-form form > :not(.sr):not(p) {
+  display: block;
+  width: 100%;
+  margin-bottom: calc(var(--k) * 10);
+}
+.do-form input:not(.sr),
+.do-form select,
+.do-form textarea {
+  height: calc(var(--k) * 38);
+  padding: 0 calc(var(--k) * 11);
+  border: 1px solid var(--wine);
+  border-radius: calc(var(--k) * 19);
+  background: rgb(255 255 255 / 0.35);
+  font-size: calc(var(--k) * 14);
+  line-height: 1.4;
+  resize: vertical;
+}
+.do-form textarea {
+  height: calc(var(--k) * 104) !important;
+  padding: calc(var(--k) * 9) calc(var(--k) * 11) !important;
+}
+.do-form select {
+  appearance: none;
+  background: rgb(255 255 255 / 0.35) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath fill='%237b1212' d='M0 0h10L5 6z'/%3E%3C/svg%3E") right calc(var(--k) * 14) center / calc(var(--k) * 9) no-repeat;
+}
+/* Điện thoại cảm ứng: dưới 16px thì iPhone tự phóng to trang khi bấm vào ô */
+@media (pointer: coarse) {
+  .do-form input:not(.sr),
+  .do-form select,
+  .do-form textarea {
+    font-size: max(16px, calc(var(--k) * 14));
+  }
+}
+.do-form ::placeholder {
+  color: var(--wine);
+  opacity: 0.85;
+}
+.do-btn {
+  display: block;
+  width: 100%;
+  height: calc(var(--k) * 42);
+  margin-bottom: calc(var(--k) * 5);
+  border-radius: calc(var(--k) * 21);
+  background: var(--wine);
+  color: #fff;
+  font-size: calc(var(--k) * 18);
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+.do-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.do-note {
+  margin: calc(var(--k) * 2) 0 0;
+  text-align: center;
+  font-size: calc(var(--k) * 12);
+}
+.do-ok {
+  padding: calc(var(--k) * 40) calc(var(--k) * 10);
+  text-align: center;
+}
+.do-ok b {
+  display: block;
+  font-size: calc(var(--k) * 34);
+}
+
+/* 9. Lời chúc */
+.do-wish {
+  height: calc(var(--k) * 585);
+  padding: calc(var(--k) * 19) calc(var(--k) * 33) 0;
+  color: #881d1d;
+}
+.do-wish h2 {
+  text-align: center;
+  font-family: Georgia, serif;
+  font-size: calc(var(--k) * 25.5);
+  line-height: 1.3;
+  letter-spacing: calc(var(--k) * 2);
+  text-transform: uppercase;
+}
+.do-wish h2::after {
+  content: '';
+  display: block;
+  width: calc(var(--k) * 35);
+  height: 1px;
+  margin: calc(var(--k) * 12) auto calc(var(--k) * 14);
+  background: currentColor;
+  opacity: 0.5;
+}
+.do-wish-s {
+  margin-bottom: calc(var(--k) * 20);
+  text-align: center;
+  font-size: calc(var(--k) * 12);
+  font-style: italic;
+}
+.do-wish > div {
+  height: calc(var(--k) * 443);
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+.do-wish article {
+  padding: calc(var(--k) * 16) calc(var(--k) * 5);
+  border-top: 1px solid rgb(123 18 18 / 0.3);
+  font-size: calc(var(--k) * 12);
+  line-height: 1.75;
+}
+.do-wish article b {
+  font-size: calc(var(--k) * 14);
+  font-weight: 700;
+}
+
+/* 10. Phong bì cảm ơn */
+.do-end {
+  height: calc(var(--k) * 517);
+}
+.do-end-b {
+  position: relative;
+  width: calc(var(--k) * 420);
+  height: calc(var(--k) * 517);
+}
+.do-bw img {
+  filter: brightness(0.62) grayscale(1);
+}
+/* Chân trang */
+.do-foot {
+  display: flex;
+  align-items: center;
+  height: calc(var(--k) * 44);
+  padding: 0 calc(var(--k) * 29);
+  background: #fff;
+  font-size: calc(var(--k) * 14);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* Nút nhạc: tròn, màu kem, góc phải dưới màn hình */
+.rd .mus,
+.rd .mus.on {
+  right: 20px;
+  bottom: 20px;
+  width: 56px;
+  height: 56px;
+  background: #fdf3dc;
+  color: #4a3b28;
+  box-shadow: 0 6px 20px rgb(0 0 0 / 0.12);
+  animation: none;
+}
+.rd .mus:not(.on) {
+  background: #fff;
+}
+.rd .mus svg {
+  width: 30px;
+}

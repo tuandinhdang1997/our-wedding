@@ -10,6 +10,7 @@
     "images": "node scripts/optimize-images.mjs",
     "images:wide": "node scripts/wide-crops.mjs",
     "audio": "node scripts/prepare-audio.mjs",
+    "do:assets": "node scripts/do-assets.mjs",
     "ornaments": "node scripts/ornaments/make.mjs",
     "deploy": "node scripts/deploy.mjs"
   },

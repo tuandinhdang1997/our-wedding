@@ -13,17 +13,17 @@ export const artUrl = (n: string) => `url(${ART}${n}.webp)`;
 export const r = (n: number) => `calc(var(--u) * ${n / 10})`;
 export const box = (x: number, y: number, w: number, h?: number): CSSProperties => ({ left: r(x), top: r(y), width: r(w), ...(h ? { height: r(h) } : {}) });
 
-type ImgProps = { k: string; /** Bản cắt ngang cho máy tính, phải có trong src/data/wide.json. */ wide?: string; sizes: string; className?: string; style?: CSSProperties; position?: string; eager?: boolean; alt?: string; onClick?: () => void };
+type ImgProps = { k: string; /** Bản cắt ngang cho máy tính, phải có trong src/data/wide.json. */ wide?: string; /** Dùng bản ngang ở cả điện thoại (khung ảnh nằm ngang). */ always?: boolean; sizes: string; className?: string; style?: CSSProperties; position?: string; eager?: boolean; alt?: string; onClick?: () => void };
 
 const WIDE = `${import.meta.env.BASE_URL}images/wide/`;
 const wideSet = (k: string, f: string) => [1440, 2400].map((w) => `${WIDE}${k}-${w}.${f} ${w}w`).join(', ');
 
-export function Img({ k, wide, sizes, className = '', style, position, eager, alt, onClick }: ImgProps) {
+export function Img({ k, wide, always, sizes, className = '', style, position, eager, alt, onClick }: ImgProps) {
   const p = photo(k);
   return (
     <picture className={`im ${className}`} style={{ ...style, backgroundImage: `url(${p.lqip})`, backgroundPosition: position }} onClick={onClick}>
-      {wide && <source media="(min-width: 900px)" type="image/avif" srcSet={wideSet(wide, 'avif')} sizes={sizes} />}
-      {wide && <source media="(min-width: 900px)" type="image/webp" srcSet={wideSet(wide, 'webp')} sizes={sizes} />}
+      {wide && <source media={always ? undefined : '(min-width: 900px)'} type="image/avif" srcSet={wideSet(wide, 'avif')} sizes={sizes} />}
+      {wide && <source media={always ? undefined : '(min-width: 900px)'} type="image/webp" srcSet={wideSet(wide, 'webp')} sizes={sizes} />}
       <source type="image/avif" srcSet={srcSet(p, 'avif')} sizes={sizes} />
       <source type="image/webp" srcSet={srcSet(p, 'webp')} sizes={sizes} />
       <img src={src(p, 960, 'webp')} alt={alt ?? p.alt} loading={eager ? 'eager' : 'lazy'} fetchPriority={eager ? 'high' : 'auto'} decoding="async" draggable={false} style={position ? { objectPosition: position } : undefined} />

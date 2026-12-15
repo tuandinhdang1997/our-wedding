@@ -86,7 +86,7 @@ export const wedding = {
       id: 'cuoi',
       title: 'Lễ Cưới',
       host: 'Trân trọng kính mời',
-      start: '2027-01-17T10:00:00+07:00',
+      start: '2027-01-17T11:00:00+07:00',
       durationHours: 4,
       venue: 'Trung tâm Tiệc cưới & Hội Nghị Mipec Palace - Tây Sơn',
       address: 'Tầng 3 · 229 phố Tây Sơn, phường Kim Liên, Hà Nội',
@@ -110,7 +110,7 @@ export const wedding = {
 
   rsvp: {
     /** URL Web App của Google Apps Script (xem README, mục "Kết nối Google Sheet") */
-    endpoint: '',
+    endpoint: 'https://script.google.com/macros/s/AKfycby2n2MMRy8IU2Ovph8pEbry5S3lbOdPpFWg6B5LrXjqnJoAxjdcCtgLRXT6-Y2zb_84VA/exec',
     /** Hạn phản hồi, ví dụ "15.12.2026". Bỏ trống thì không hiện dòng này. */
     deadline: '',
   },
