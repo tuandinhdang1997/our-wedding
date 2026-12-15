@@ -23,13 +23,13 @@ Thử link mời có tên khách: http://localhost:5173/?to=Anh+Nam+và+Gia+đì
 
 | Địa chỉ | Giao diện | Mã nguồn |
 |---|---|---|
-| `/` | Tông nâu vàng, bìa hai cánh cửa | `src/App.tsx`, `src/components/` |
+| `/` và `/do/` | **Bản chính.** Đỏ rượu, phong bì mở ra, khung ren, hoa rum, ngọc trai | `src/do/` |
 | `/vow/` | Phù điêu trắng, khung oval, phong bì, tờ lịch | `src/vow/` |
-| `/do/` | Đỏ rượu, phong bì mở ra, khung ren, hoa rum, ngọc trai | `src/do/` |
+| `/nau/` | Tông nâu vàng, bìa hai cánh cửa | `src/App.tsx`, `src/components/` |
 
 Tất cả dùng chung `src/config/wedding.ts` (tên, ngày giờ, địa điểm, tài khoản, nhạc). Ảnh và lời văn riêng của bản `/vow/` nằm trong `src/config/vow.ts`.
 
-**Link riêng cho từng khách ở bản `/vow/`:** mở https://tuandinhdang1997.github.io/our-wedding/vow/#tao-link, dán danh sách tên rồi sao chép. Kiểu `?to=Anh+Nam` cũng dùng được.
+**Link riêng cho từng khách:** mở https://tuandinhdang1997.github.io/our-wedding/#tao-link (bản `/vow/` cũng có trang tương tự), dán danh sách tên rồi sao chép. Kiểu `?to=Anh+Nam` cũng dùng được.
 
 Bản `/vow/` có hai bố cục: máy tính (từ 900px) tràn hết chiều ngang, điện thoại xếp dọc. Ảnh ngang cho máy tính được cắt từ ảnh gốc theo `src/data/wide.json`; sửa file đó rồi chạy `npm run images:wide`.
 
@@ -75,7 +75,7 @@ Khi có phản hồi, Google Sheet tự tạo hai trang tính:
 
 ## 4. Đưa lên mạng
 
-**Đang dùng: GitHub Pages** — bản mới ở https://tuandinhdang1997.github.io/our-wedding/vow/, bản cũ ở https://tuandinhdang1997.github.io/our-wedding/
+**Đang dùng: GitHub Pages** — https://tuandinhdang1997.github.io/our-wedding/
 
 Sau khi sửa nội dung, chạy:
 

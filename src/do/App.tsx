@@ -6,6 +6,7 @@ import { useMusic } from '../lib/music';
 import { Album } from '../vow/Album';
 import { GiftBox } from '../vow/GiftBox';
 import { readGuest } from '../vow/guest';
+import { LinkMaker } from '../vow/LinkMaker';
 import { MusicButton } from '../vow/parts';
 import { Img, Missing, useReveal } from '../vow/ui';
 import { Art, Count, Form, Petals, Slider, Wishes, artUrl, at, k } from './parts';
@@ -30,7 +31,9 @@ export function App() {
   const guest = useMemo(readGuest, []);
   const music = useMusic();
   const [view, setView] = useState<null | 'album' | 'gift'>(null);
-  const ref = useReveal(true);
+  // Công cụ tạo link cho từng khách: mở <địa chỉ trang>#tao-link
+  const [maker, setMaker] = useState(() => location.hash === '#tao-link');
+  const ref = useReveal(!maker);
 
   useEffect(() => {
     const pop = () => setView(null); // nút Back của điện thoại chỉ đóng lớp phủ
@@ -54,6 +57,17 @@ export function App() {
     setView(v);
   };
   const hide = () => history.back();
+
+  if (maker) {
+    return (
+      <LinkMaker
+        onBack={() => {
+          history.replaceState(null, '', location.pathname);
+          setMaker(false);
+        }}
+      />
+    );
+  }
 
   const { groom, bride } = wedding.couple;
   const ev = mainEvent();

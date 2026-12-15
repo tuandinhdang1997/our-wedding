@@ -6,6 +6,6 @@ export default defineConfig({
   // GitHub Pages phục vụ trang ở /our-wedding/ — script deploy đặt BASE_PATH; chạy trên máy thì là '/'.
   base: process.env.BASE_PATH || '/',
   plugins: [react(), tailwindcss()],
-  // Ba trang: / (tông nâu vàng), /vow/ (phù điêu trắng) và /do/ (đỏ rượu).
-  build: { rolldownOptions: { input: { main: 'index.html', vow: 'vow/index.html', red: 'do/index.html' } } },
+  // / và /do/ cùng mở bản đỏ rượu (bản chính) · /vow/: phù điêu trắng · /nau/: tông nâu vàng.
+  build: { rolldownOptions: { input: { home: 'index.html', red: 'do/index.html', vow: 'vow/index.html', brown: 'nau/index.html' } } },
 });
