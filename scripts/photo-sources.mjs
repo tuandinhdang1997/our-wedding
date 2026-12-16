@@ -1,5 +1,5 @@
 // Danh sách ảnh gốc của thiệp nhà trai. File gốc chỉ được ĐỌC, không bao giờ bị sửa.
-//  • rose:  ../Rose KLinh, toàn bộ
+//  • rose:  ../Rose KLinh, trừ các ảnh trong HIDDEN
 //  • cung-dien: ../tai-nguyen/Ảnh Chính thức/SỬA CHI TIẾT, toàn bộ (ảnh HIE…, chụp ở cung điện)
 //  • trang-1:   ../tai-nguyen/Ảnh Chính thức/album 20x30 (bìa + 10 trang album in, ảnh cung điện)
 //  • trang-2:   ../tai-nguyen/Ảnh Chính thức/IN CD KHANH LINH (bìa + 12 trang album in, ảnh vườn hoa và studio)
@@ -24,6 +24,9 @@ async function dir(...names) {
   return at;
 }
 
+/** Ảnh cô dâu chú rể không muốn đưa lên thiệp. */
+const HIDDEN = ['HAN09669'];
+
 export async function photoSources() {
   const rose = await dir('Rose KLinh');
   const drive = await dir('tai-nguyen', 'Anh Drive');
@@ -46,7 +49,7 @@ export async function photoSources() {
     ...(await all('cung-dien', official)),
     ...(await book('trang-2', 'IN CD KHANH LINH', 'bia-doi.jpg')),
     ...Object.entries(prints).map(([key, f]) => ({ key, chapter: 'anh-phong', src: path.join(studio, f) })),
-    ...(await all('rose', rose)),
+    ...(await all('rose', rose)).filter((p) => !HIDDEN.includes(p.key)),
     ...[
       { key: 'PHONG-BI-1', src: path.join(rose, 'HAN00256.jpg'), box: [24, 20, 60, 50.6] },
       { key: 'PHONG-BI-2', src: path.join(rose, 'HAN00283.jpg'), box: [21, 23, 58, 49] },

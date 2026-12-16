@@ -1273,9 +1273,6 @@ mark {
 .al-f button {
   aspect-ratio: 0.72;
 }
-.al-g .full {
-  grid-column: span 6;
-}
 .al-g {
   display: grid;
   grid-template-columns: repeat(6, 1fr);

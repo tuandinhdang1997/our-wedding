@@ -11,17 +11,25 @@ const photos: Photo[] = CHAPTERS.flatMap((c) => [...c.pages, ...c.prints, ...c.p
 
 // Điện thoại: 1 ảnh lớn + 2 ảnh nhỏ, rồi 2 ảnh bằng nhau, rồi đảo bên; hết vòng thì lặp lại.
 const PATTERN = ['big', '', '', 'half', 'half', 'big r', '', '', 'half', 'half'];
-/** Phần dư sau các vòng đủ 10 ảnh phải tự kín hàng: 0, 3, 5, 8 thì theo PATTERN, số khác thì dùng cặp hoặc bộ ba. */
-const TAIL: Record<number, string[]> = { 1: ['full'], 2: ['half', 'half'], 4: Array(4).fill('half'), 6: Array(6).fill(''), 7: [...PATTERN.slice(0, 3), ...Array(4).fill('half')], 9: Array(9).fill('') };
+/** Cách xếp đoạn cuối để luôn kín hàng, theo số dư khi chia 10. Số dư 0, 3, 5, 8 thì PATTERN tự kín. */
+const TAIL: Record<number, string[]> = {
+  1: ['big', '', '', 'half', 'half', 'big r', '', '', '', '', ''],
+  2: ['half', 'half'],
+  4: Array(4).fill('half'),
+  6: Array(6).fill(''),
+  7: ['big', '', '', ...Array(4).fill('half')],
+  9: Array(9).fill(''),
+};
 const cell = (i: number, n: number) => {
-  const full = n - (n % 10);
-  return i >= full && TAIL[n % 10] ? TAIL[n % 10][i - full] : PATTERN[i % 10];
+  const tail = TAIL[n % 10] ?? [];
+  const start = n - tail.length;
+  return i >= start ? tail[i - start] : PATTERN[i % 10];
 };
 
 // Máy tính: lưới 6 cột, BIG to gấp đôi (4 ô), WIDE nằm ngang (2 ô; số % là vị trí cắt theo chiều dọc).
 // Mỗi chương phải có tổng số ô chia hết cho 6 thì hàng cuối mới kín: cung điện 48 ô, vườn hoa 54 ô.
-const BIG = new Set(['HIE02342', 'HIE02546', 'HIE02686', 'HIE03025', 'HIE03355', 'HIE03751', 'HAN00046', 'HAN00205', 'HAN00422', 'HAN00707', 'HAN00871', 'HAN09538', 'HAN09669']);
-const WIDE: Record<string, number> = { HIE02874: 88, HIE02963: 94, HAN00568: 74 };
+const BIG = new Set(['HIE02342', 'HIE02546', 'HIE02686', 'HIE03025', 'HIE03355', 'HIE03751', 'HAN00046', 'HAN00205', 'HAN00422', 'HAN00707', 'HAN00871', 'HAN09538', 'HAN09441']);
+const WIDE: Record<string, number> = { HIE02874: 88, HIE02963: 94, HAN00568: 74, HAN00746: 62 };
 
 function Lightbox({ i, set, onClose }: { i: number; set: (i: number) => void; onClose: () => void }) {
   const x0 = useRef<number | null>(null);

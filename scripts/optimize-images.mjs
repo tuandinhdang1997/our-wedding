@@ -55,7 +55,7 @@ await Promise.all(
 await fs.writeFile(path.join(APP, 'src', 'data', 'photos.json'), JSON.stringify(photos, null, 1));
 
 // Ảnh xem trước khi chia sẻ link (Zalo, Messenger, Facebook): 3 ảnh dọc ghép ngang, 1200×630.
-const OG = ['HAN00422', 'HIE02424', 'HAN09669'];
+const OG = ['HAN00422', 'HIE02424', 'HAN00871'];
 const gutter = 6;
 const panelW = (1200 - gutter * 4) / 3;
 const panels = await Promise.all(
