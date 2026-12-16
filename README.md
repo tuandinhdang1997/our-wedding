@@ -2,7 +2,7 @@
 
 Trang đang chạy: https://tuandinhdang1997.github.io/our-wedding/
 
-Thiệp nhà gái là dự án riêng, nằm ở thư mục `../wedding-nha-gai` và repo `our-wedding-linh-day`. Sửa bên này không ảnh hưởng bên kia.
+Thiệp nhà gái là dự án riêng, nằm ở thư mục `../wedding-nha-gai` và repo `OurWedding-LinhDay`. Sửa bên này không ảnh hưởng bên kia.
 
 Hai mẫu cũ vẫn mở được ở `/vow/` và `/nau/`. Chúng là bản build sẵn trong thư mục `ban-cu/`, không sửa nội dung được nữa; mã nguồn cũ nằm ở commit `9661bcf`.
 
