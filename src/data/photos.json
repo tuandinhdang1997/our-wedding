@@ -1,682 +1,839 @@
 [
  {
-  "id": "rose-01",
+  "id": "trang-1-00",
+  "original": "TRANG-1-00",
+  "chapter": "trang-1",
+  "width": 2400,
+  "height": 1800,
+  "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQAgCdASoQAAwAA4BaJQBOgMX63CvaP7wAAPlg5ylP7MIT2AUtWTbY2CuO6OKogOblPAVp1ZofMyeKZ0In9MVtR/NG24lxlNGxYf+gGpmh1peL4iUrFymHve3aV9IJVgAAAA==",
+  "alt": "Album cung điện, trang bìa"
+ },
+ {
+  "id": "trang-1-01",
+  "original": "TRANG-1-01",
+  "chapter": "trang-1",
+  "width": 2400,
+  "height": 1800,
+  "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAwAgCdASoQAAwAA4BaJQBOgMV9phUpraBAAAD+0rGYZT9EmQzgYnIDc9/KnN8rIEN0PY/lKLmHf1hJ7U5y5ydrA6glEAamRdw1P0xYTQ+b+hNY67reOdSAzahDS5bt7J7+tmU6Aqia7vft+8c95N9LzAAvH8FmIQAAAA==",
+  "alt": "Album cung điện, trang đôi 1"
+ },
+ {
+  "id": "trang-1-02",
+  "original": "TRANG-1-02",
+  "chapter": "trang-1",
+  "width": 2400,
+  "height": 1800,
+  "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAwAgCdASoQAAwAA4BaJQBOgMXr26Qd17CanAD+C5cBKFJgkMuLe81bnVSuN+eltbaGgcYo5VpXUeQf4FfOsRcOf9apgGJBThnZxPLQ0PUpUTovKfPjbzZ5U4EjTY0Btru8EdP93tBnbPAT+KcQGkjB3QAAAA==",
+  "alt": "Album cung điện, trang đôi 2"
+ },
+ {
+  "id": "trang-1-03",
+  "original": "TRANG-1-03",
+  "chapter": "trang-1",
+  "width": 2400,
+  "height": 1800,
+  "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABQAgCdASoQAAwAA4BaJZwAD4zQdLRHhlOwvAAA/tc/587fkxYTl1EndF0QlvjYM5nt9XpJhvXvf1h+VbCPPawT2EJGmxXUG12cNOM+9kO+WQphQJZLeWEYPvwC/iDvA+ei5bVbYAA=",
+  "alt": "Album cung điện, trang đôi 3"
+ },
+ {
+  "id": "trang-1-04",
+  "original": "TRANG-1-04",
+  "chapter": "trang-1",
+  "width": 2400,
+  "height": 1800,
+  "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAACwAQCdASoQAAwAA4BaJQBOgCFiygZQAP3Eyg6zbNcafJjR+6M7Zvp8T19TUfHDPrk84xlA/sCK8K8fdh2NVi7iX3dS+bW7BNZ10jdphY04vDeWM5ZasymaFCBU0uuHGilqGRqClpeAAA==",
+  "alt": "Album cung điện, trang đôi 4"
+ },
+ {
+  "id": "trang-1-05",
+  "original": "TRANG-1-05",
+  "chapter": "trang-1",
+  "width": 2400,
+  "height": 1800,
+  "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwAgCdASoQAAwAA4BaJZACdADRAgMEuGJ/wAD+8RK5C821hWVg3TidwaZop1Kyn6BxpMkmGqyvxcjn2Sz7X1U1vMpM+bUS6Dv14NJWMApCaVv8ZJuc6GAZpZUFQPnbGPwCb6FgAAA=",
+  "alt": "Album cung điện, trang đôi 5"
+ },
+ {
+  "id": "trang-1-06",
+  "original": "TRANG-1-06",
+  "chapter": "trang-1",
+  "width": 2400,
+  "height": 1800,
+  "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQAgCdASoQAAwAA4BaJYgCdAELWCsYCZxwAP72rs/lFRJetdMKg+fvLAZEJSO+f/xy9V8/aAWNklj9tfcSuBsOCksaXKKhAPBal8SORepGpu4HJDtYoqWeUz9tAuVl7OAAAA==",
+  "alt": "Album cung điện, trang đôi 6"
+ },
+ {
+  "id": "trang-1-07",
+  "original": "TRANG-1-07",
+  "chapter": "trang-1",
+  "width": 2400,
+  "height": 1800,
+  "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAwAA4BaJQBOgCFmQHpcofUgAP75ER+n/kYNjKt764G4XqSrXyXgQvJpP//db6MnkE/9G6+/y+y1KPmjFlDtDDE6kBjjUpqQqdBbPGjK9RUgZha4qwAA",
+  "alt": "Album cung điện, trang đôi 7"
+ },
+ {
+  "id": "trang-1-08",
+  "original": "TRANG-1-08",
+  "chapter": "trang-1",
+  "width": 2400,
+  "height": 1800,
+  "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAACwAQCdASoQAAwAA4BaJQBOgCHfwF2AAP7eMft3RWWAUkyrKE6Xer75j6XsQIre1LrDCuddKvavvUEeMq17Kj6zIRk3+ZRnGYh7jeaQIZNAQHB0rsmwmWHmtACRPHaAxqvPFSAteSvUT4bcAAA=",
+  "alt": "Album cung điện, trang đôi 8"
+ },
+ {
+  "id": "trang-1-09",
+  "original": "TRANG-1-09",
+  "chapter": "trang-1",
+  "width": 2400,
+  "height": 1800,
+  "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwAgCdASoQAAwAA4BaJQBOgMXm7P5Q2ysAAAD+9rL3jbnvdumHHNHe0fv9DdMWL3u9dy+GKhHo0OfQ8HJwV8eb34wsCiP6F9aYFTVrhZzm8D+7UyCZmM3xzeKHr/k+7Xddb8YPU/5vY0DwAAA=",
+  "alt": "Album cung điện, trang đôi 9"
+ },
+ {
+  "id": "trang-1-10",
+  "original": "TRANG-1-10",
+  "chapter": "trang-1",
+  "width": 2400,
+  "height": 1800,
+  "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQAgCdASoQAAwAA4BaJQBOgCFsGfUO52CAAPwz+opN2nJFlLYGZzcmMO57vlB/aE4Q5PpDwty0was9r9k+lazQSSKM49lNk+Ohbv3fd2uSSXaGzIiBwAl/REEcw7k7BI8LSk8AAAA=",
+  "alt": "Album cung điện, trang đôi 10"
+ },
+ {
+  "id": "hie02342",
+  "original": "HIE02342",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBdgMZPZJZaHKyzArp58o4BqAAD+NFOI2xRufDC0ZedrFwqZPu97Ie150J+/QP+5atG74SavX6swJaKvH/FFgOYb7MgBZrzhgJIblEsmQVu9J0hfc70BmgEFhAjZmxg9IOHXnhKvGiCM9UqIwHHwiXlE5NgaIIZAAA==",
+  "alt": "Cô dâu và chú rể đứng bên cửa vòm, tà voan ren trải dài trên sàn gạch hoa"
+ },
+ {
+  "id": "hie02424",
+  "original": "HIE02424",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwC7IP8gtxYoWpDUmpqu+t1TQAD+7wi+r/DBaPl4zFeVMWlT97thgrzDblT0YiA+f7Pv64VMzTb2BKFJz9fqE0QVJifc6EZ63RY/faEyt5V4K8Ivg2m2x7mNgX7PSsvnkxZM1m6NPbDSn6FaZN+T8tLP7vPf/YaO0afu7+kje9E+9uBCJPJ4TXMu4sp24kJhZ1gA",
+  "alt": "Chú rể nắm tay cô dâu dưới khung cửa vòm sắt hoa lớn ngập nắng"
+ },
+ {
+  "id": "hie02512",
+  "original": "HIE02512",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwCsACBjyfRIJdDytL8G3UgA/u8Ppg8sdlcgyCkB+k1dPzKO4BBRQ6fGmuZgv15kLr97H/DFHJXFVaKvBbRZ69y/Hzahz2KnKZvmnVzw9BN22I+0bFi71wie77mcfN7qM1H3ApaK7MshvoSQ/yigWTbKgYpIl5Of+4KMWmtwpfM1FSPOw8286ZSwAA==",
+  "alt": "Cô dâu và chú rể nắm tay nhau hướng về khung cửa vòm ngập nắng"
+ },
+ {
+  "id": "hie02546",
+  "original": "HIE02546",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOmUAXoAmLAaP2cEL82FbgA/sRlaiTlkveK3A+78isOlvtkFwGBL/ok1y1o1iXuMsLo5mYAau/r5OnMKijMiShamRVvvPogmDknp6oqwHbwU8sRKv5IPBXo2cu/viwKsjC0pZIfh25jjxDkiOFuzMVcMKCyRYlDaAAA",
+  "alt": "Cô dâu nhắm mắt tựa vào vai chú rể, voan ren phủ trên tóc"
+ },
+ {
+  "id": "hie02686",
+  "original": "HIE02686",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZQC7AYwSnO1x4RT+iibsQc+AAP2p4q6A90lxbDRP2UASdyh4q8zehsEQyAsRdix/AaJqupw+dF58mnFB6vVj02Mah0oGePfFGLALXdiNr7cjVkgxef7zJF1iMup0gW1lLimpsicJb92UF6fNAOt3oQMz+JD26/sf0Mylrr6c2vsNPbSbvxFeTKn80Tw+1WFuSYV53KwmquuMyAwgAA==",
+  "alt": "Cô dâu và chú rể tựa trán vào nhau trước khung cửa sắt hoa"
+ },
+ {
+  "id": "hie02699",
+  "original": "HIE02699",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBbZMYOb7e4ADoFAuFEgQ8c7AAD+8tkYVscLNjO1JDsCuwxbPCjALZvP6XcWImK3r0jRfhD81AT/ngB9Mlm1IbtfTCHeHtFAmy35FxiX0bBG8+wTfL9483A4P7M9mbPqeOtNCQLkAFn9fRGp9kuovMWdHbK/lqAAAA==",
+  "alt": "Cô dâu vòng tay ôm cổ chú rể, tay đeo nhẫn cưới bên bó hoa trắng"
+ },
+ {
+  "id": "hie02874",
+  "original": "HIE02874",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZQDA7f/gO1tpF4Wi+2M89xtMAP7F32Tn1iCKm29/cfgYOxXXeK02J4iKa8WrjdpJMOoSRIKWj8O7phFeOsFDAbRuxFhsw9YLst7xr00ADH5xIIhJ1DhHMDraDWe/eEe+HuUFt8C2bnlnSQefzS69+Na/r/j2HZYiJrKmJWY3XCcyJpAljYSyX2xx1s9kAAA=",
+  "alt": "Cô dâu và chú rể hôn nhau khi tà voan tung bay sang một bên"
+ },
+ {
+  "id": "hie02963",
+  "original": "HIE02963",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwDA+8AgwhVRwkVOVzHKaTRL40AA/pasDrbloB/wAK2rlRc97usDLIcHezlWVV9/slGGK/xNbhr67of9thj2qrZMeG3OLprw3uzyHj16FSOB5HNyTC+Gr8wVjYDz6bsJCEgeyZdYviEfGGXXIj0xq93+gVUfNNWqKg7OFmrnv1lT18KKPvQlW1uZu1C7VAgQWRQAAAA=",
+  "alt": "Tà voan dài tung bay khi cô dâu và chú rể đứng trước khung cửa vòm"
+ },
+ {
+  "id": "hie03025",
+  "original": "HIE03025",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOmUABfhpT6za1aAmgeAAD5cyYqVdhG4uptydLHFROlSYbHMg9xmyod40GVjYB1XNfndxfeymxjY/SFvPBBcYixuylae0oqtHn4s8dR6Vv9qrSxGQVLLspq51qJncKpPIVyhrbdO8OCEF7oYV4y0TOaryEHU56dIKkb5AA=",
+  "alt": "Chú rể nâng tay để cô dâu xoay một vòng trong sảnh vòm"
+ },
+ {
+  "id": "hie03072",
+  "original": "HIE03072",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAQBACdASoQABgAPu1Ct1apoqakGAEwHYllAJ0AaJ+3YjvVnqjYqly50AD+/GamXcX3wEyQVGhAHqwz2P68EwWOLBYNkh99iLLzVdZG+LtctALh9I3FiH9NbHO2tWOo/AnwJTsKbSSSjV4YeS0NUqAAA8ncffThy23hJ56BZwAAAA==",
+  "alt": "Cô dâu nâng má chú rể, hai người kề sát bên nhau"
+ },
+ {
+  "id": "hie03104",
+  "original": "HIE03104",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwCo9CHguzAeqYThPTAImmAA/u8SMd0kx35L9rTuQ5RVNW1WsQBMnBevyK7XWhX38es8CMoSDg5O2jXM+MPaBKB0oLMcNS0f+eTUQ6UDUrIx9y/DkHCglL1ZgSx+ppRO9SxYhNiQAA==",
+  "alt": "Chân dung chú rể trong bộ vest tối màu, tay chỉnh cà vạt"
+ },
+ {
+  "id": "hie03237",
+  "original": "HIE03237",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADwAwCdASoQABgAPu1yrU+pp6QiMAgBMB2JQBOgBDrwX+labJjuTapgAP7r4E31Q7aRNFSXMPJwNW39NVrfn/8UiC55OnTwSyog2IgYNhXP1b9IDQcAE1VWrZRGVB8ysxH/7TUhcKUz14kMmj5B2ECFVYh/fLrA4GBA34zDMaL1lUAA",
+  "alt": "Cô dâu và chú rể ngồi bên nhau trên ghế dài, tà voan trải xuống sàn"
+ },
+ {
+  "id": "hie03247",
+  "original": "HIE03247",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOgBDrqrfHV+BJ4Lth/MgAA/r+RutFZt/VCDqPgjvOTXYH5tLswI1ZdiJyLXVBjwz1hTmn+txcJb2vDUsMSYvxRYzXLQXN/6ovg2QVnkmh39RqwlqdepSCLiWNtkM7tgQFpxBvtv+y/Y4rPG5ChsDEtX8XwEWTAuG0Z2DgAAA==",
+  "alt": "Cô dâu và chú rể ngồi trên ghế dài, cùng nhìn về phía trước"
+ },
+ {
+  "id": "hie03253",
+  "original": "HIE03253",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAwBACdASoQABgAPu1kq04ppaQiMAgBMB2JQBOgMYJZFDqDfp1Lk5ixC1AA/tBLtV8F7oh7Jp6TG0C9MG55G25fNCBPw+dtKi2TYBmHsjvEy7IJpn3gzclXyrgEviirxUqZLADGX3SoI+8Tv5Ya0xgdl3BftdBVR/F4u+9JxWsLA3LOafDalLEGJP5gAA==",
+  "alt": "Cô dâu ngồi trên ghế dài, chú rể bên cạnh ngắm nhìn cô dâu"
+ },
+ {
+  "id": "hie03266",
+  "original": "HIE03266",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOgZYJz8Yn706Il9K1VnNaNzEAA/ph7w7YHHCJBX4F6IjGuuuPw6adcl0G7eeFlfVDPLNxhVyDcfVmYxWABqceDDIfsef1ck7g6fqov4tAgHbd0elY48R8PjfNwOWxP7b/H2Zm/N7SzBHZ995Sbe87KK8VJwZhSNv3eH+8hZZqi7GIAAA==",
+  "alt": "Cận cảnh bó hoa lan trắng và đôi giày cưới đính đá của cô dâu"
+ },
+ {
+  "id": "hie03355",
+  "original": "HIE03355",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JQBdgBDvxAptks4eEsrTsAP7i9ZAW3rAfbnhT3WBDj7SP6oVrP/Im1EKbt2oXaElnxETLlbVhOx7g55E3GwJtr2eF0Ubw5auf5qnX8GcqnnIRoFYlYTYapvDqgGH+vKqP2DPxxbHtlpZT/KgAAAAA",
+  "alt": "Cô dâu ngồi một mình trên ghế dài, tay cầm bó hoa trắng"
+ },
+ {
+  "id": "hie03485",
+  "original": "HIE03485",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwC7AB6XJB20eLjKeFx8tAAA/vQyyQgmgDMWv5wrWcqj/eQJcgPJL60lqdgEGwDbjR9Dn3YJvCPeCcLoAr3pzyb0b8b6S6RVfzfu9xwBc86i5OeVqxjDlIoYTJXvuBMmgMd2cELkAAAA",
+  "alt": "Cô dâu đứng giữa cầu thang, nâng tấm voan ren phủ qua đầu"
+ },
+ {
+  "id": "hie03510",
+  "original": "HIE03510",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADwAwCdASoQABgAPu1kqU2ppaOiMAgBMB2JQBOgBDiRxMqRTo/NT+/gAP7zIl3jMEpkn7e2X+SunifopcS9fPxQgBvMyFlUc9Iu+hgWw184iliOoE+WsSlhAbzhVX//Wd9k+MqBxiJ+jX8y5TvTIRVElhlXrzxIGg9kFs+BWB7xziVc4AA=",
+  "alt": "Chú rể nâng tấm voan của cô dâu trên bậc cầu thang"
+ },
+ {
+  "id": "hie03698",
+  "original": "HIE03698",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAABQBACdASoQABgAPu1iqU2ppaQiMAgBMB2JYgCsACHh4mBM6jDEnIKXTerAAP7ypFeArswUo8kLxEX7iTkKxeLH647WytGSwHd3YcjrK+hyZ/nvehu7hBxYm1k6+72AcIimtjbt9svoYrp4e3y/6ShCDcFpigWCsyZH4riyKQFoAmp1md3R2y8AAAA=",
+  "alt": "Cô dâu đứng trên cầu thang, tấm voan ren xoè rộng hai bên"
+ },
+ {
+  "id": "hie03710",
+  "original": "HIE03710",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAABwBACdASoQABgAPu1mqk2ppaQiMAgBMB2JZQCw7Gle278KRf3N7mtyFu5eAAD+/m6DqcUrCr8TWtLE8FnoqbrNnXwxrosfpplVrwyX+xIn2V8WUs4sYO9/e2ApWNNXvqrhIyC2kZfaL21hyiixndJ91Bn1thaGIPIr64UOK0vLuAAA",
+  "alt": "Cô dâu và chú rể cùng đứng dưới tấm voan ren trên cầu thang"
+ },
+ {
+  "id": "hie03729",
+  "original": "HIE03729",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABQBACdASoQABgAPu1kqk4ppaQiMAgBMB2JYwCsACHgTptqO7cPWThTxtlwAP7ypY9vQwqfv4vpytNaTmFPVeFlPtga89bicjOj06CTAebO6ztJu9VwODChmR54nIlXdK2nQZi1ZDspPKD+wD4YxafSz1XLmF9ZQAA=",
+  "alt": "Cô dâu và chú rể nhìn nhau trên cầu thang, tà voan trải dài theo bậc"
+ },
+ {
+  "id": "hie03751",
+  "original": "HIE03751",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAAAwBACdASoQABgAPu1iqU2ppaQiMAgBMB2JYwCsAYyy3sprAFvScQtwnawA/vQjZV/EJhz/9gzYjHsWUoGcWIeQzLyR+aekHSBetbZnJ1yQs93zhlbNJQWDvvuc8CxtmS4cZm/ZqLYsP4HLePuYKzNr9ykGChyxvAHhRmYOMMZ/YrVrPpP9Ub8F9/Y9Ea2NDs1uWal12GWY1YwosBLSAwAA",
+  "alt": "Chú rể nâng tay cô dâu lên hôn, cô dâu mỉm cười"
+ },
+ {
+  "id": "hie03805",
+  "original": "HIE03805",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JQBdmUABp1CHf+IZJKP64AP70GzLfjcQcPiktbsjE3iMnh/IEFk+fwotrYiqxUNaYRNITGHWSBo9KztC+QW2SIGdUZeDns6ffQUzkVs2cZnye6SZogAAA",
+  "alt": "Cô dâu và chú rể đứng đối diện nhau trong vệt nắng trên cầu thang"
+ },
+ {
+  "id": "hie03871",
+  "original": "HIE03871",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBWF4AVwAnyR7GwN3ITgohoAAOFFJ//yGSriJgMY5A3X+E+F9x08qeG6S/0Ptnds5E1tjjC1MMysDLcPDx7jzhofELZ68ILNjRdrWPSU2jDFFYsG4dFciW8U7uc04jYwJxV0Kb376BB5Sf8bIJC/l/0yWekxSliYo7i3RfPkAA==",
+  "alt": "Đôi tay chú rể ôm lấy cô dâu, nhẫn cưới lấp lánh trên nền váy ren"
+ },
+ {
+  "id": "hie03875",
+  "original": "HIE03875",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOmUAnABEswNPzNyiPAAP7RRECPVTOMvCDOlyQpADQQZ61qLo8rN1wvkDCSHuSjhAGKYbnvM8yMISBcwn3kY7iKQTCY574q3vPLLU7JzHC2z5G5JDFiFfvObAyKI5RyIodSBkuImfAA",
+  "alt": "Cô dâu và chú rể cùng bước lên cầu thang dưới hành lang vòm"
+ },
+ {
+  "id": "hie03917",
+  "original": "HIE03917",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAABQBACdASoQABgAPu1krU6ppaSiMAgBMB2JQBOmUABp2ikaunBj3rTnoRgAAP7vZ2VYSLxa6oqAeBEvnJ2kORoX6kwhisB8i6qcxfEy9TxfARNp8dUcDn97E3Y+KzNLv5M/mx5fIgMkUagbRPefZhgA",
+  "alt": "Cô dâu và chú rể đứng trên cầu thang dưới mái vòm, tà voan bay phía sau"
+ },
+ {
+  "id": "hie03970",
+  "original": "HIE03970",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOmUAS3QvzjOe7xgdlVgAD+3ck8GAXZK0KuLp+URIo2qZgp4cXlltfP8JaIyi0ATWX7t5vfj+pMIYrF7dWB2dVBx0YMsbZt2Bhr7ecP8CLNPxyWURE5nKfAoBkZtzHi6AAA",
+  "alt": "Đôi giày cưới đính đá, ba chiếc nhẫn và những cành lan trắng"
+ },
+ {
+  "id": "hie03997",
+  "original": "HIE03997",
+  "chapter": "cung-dien",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZACdAYw63nkuc7IfYlXOejnfq2AA/tKL3hSPWCS/ZyVDvnQHIXN+V+81HUo0eXWtWRmvAiLDx+IhJUkyfWhA6kq7Zbq8G09Ej/1IjxZsy7jzSqB28fxNQe+Qyla6SRZEB/z9nWRt6vY7tN0Kvk/NW9m/p9se06MfYv9+CjXYU+YXzkb1pAjGEB7JdkIAAAA=",
+  "alt": "Chú rể đứng trước ô cửa sổ nhìn ra vườn cây"
+ },
+ {
+  "id": "trang-2-00",
+  "original": "TRANG-2-00",
+  "chapter": "trang-2",
+  "width": 2400,
+  "height": 1735,
+  "lqip": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAABwAQCdASoQAAwAA4BaJYwAAtohcAD++LMYxdRM0Qux34mPcnTCH5gMmUIc1+LM3JlA/rJXIcfC8OAA",
+  "alt": "Album vườn hoa, trang bìa"
+ },
+ {
+  "id": "trang-2-01",
+  "original": "TRANG-2-01",
+  "chapter": "trang-2",
+  "width": 2400,
+  "height": 1800,
+  "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAwAA4BaJQBOgB6P+WajFYAA/vIu0r64bXb3V+ySLRUSpGY596uTP7x9Hqr4aN7vmjn8Abx8Depg/rv81fGqs0V8rT+AAAA=",
+  "alt": "Album vườn hoa, trang đôi 1"
+ },
+ {
+  "id": "trang-2-02",
+  "original": "TRANG-2-02",
+  "chapter": "trang-2",
+  "width": 2400,
+  "height": 1800,
+  "lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoQAAwAA4BaJYgCdAEO6d/9wg6gAP73/xTlweGLmCfGO9mP5YXNae0cnDLk43oJk976mhAy8zPfAGd7xgY5AkAA",
+  "alt": "Album vườn hoa, trang đôi 2"
+ },
+ {
+  "id": "trang-2-03",
+  "original": "TRANG-2-03",
+  "chapter": "trang-2",
+  "width": 2400,
+  "height": 1800,
+  "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAwAA4BaJZACdADzogrqsjIAAP7yL95MLYKR1Tel0tG3QUSayYTW/ieG5FPPBzQp6ndNCBA+nO2JNIHgvXos0E7GFAzEGipkkUeeYAA=",
+  "alt": "Album vườn hoa, trang đôi 3"
+ },
+ {
+  "id": "trang-2-04",
+  "original": "TRANG-2-04",
+  "chapter": "trang-2",
+  "width": 2400,
+  "height": 1800,
+  "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAwAA4BaJYgCdAEOdRUlHPFAAP7zf4HIzKP7UwSe9DihVeJaD9ry3ESSafxLWK63Bb6kFcMbFX1qCcvQrNTNc4nmMxs4DMAAAA==",
+  "alt": "Album vườn hoa, trang đôi 4"
+ },
+ {
+  "id": "trang-2-05",
+  "original": "TRANG-2-05",
+  "chapter": "trang-2",
+  "width": 2400,
+  "height": 1800,
+  "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoQAAwAA4BaJQBOgCHcwhwda/3wAP7zozgXAo/ekyDkSiuI1zvCipKqQOw2Z9FUtY1iCAm+3g25mIzr8rdMSHCSuv3ityEMwU3cwAAA",
+  "alt": "Album vườn hoa, trang đôi 5"
+ },
+ {
+  "id": "trang-2-06",
+  "original": "TRANG-2-06",
+  "chapter": "trang-2",
+  "width": 2400,
+  "height": 1640,
+  "lqip": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAwAgCdASoQAAsAA4BaJQBOgCIfvzOj+b7QAAD+6qoIL5EDjPTImsDG49YTTiP0O6nol/N6NgLIG1mGowOjs2fEPpzROIXfoxpzoAAA",
+  "alt": "Album vườn hoa, trang đôi 6"
+ },
+ {
+  "id": "trang-2-07",
+  "original": "TRANG-2-07",
+  "chapter": "trang-2",
+  "width": 2400,
+  "height": 1800,
+  "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAwAA4BaJYgCdAERH7AQdNIYAP7tlswQ6ZlUD/7ud8pWyOGX33xOduCJelA5dWwn2jTaGlNKQBiMWcx92dm5gQoSUw0g9ROAAA==",
+  "alt": "Album vườn hoa, trang đôi 7"
+ },
+ {
+  "id": "trang-2-08",
+  "original": "TRANG-2-08",
+  "chapter": "trang-2",
+  "width": 2400,
+  "height": 1640,
+  "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQAAsAA4BaJQBOgBhosNVYNAD+7d58pE1ikUeaYZabnoO6SnCqAuePoiar1F2l4nvYESH5KFBrqG216VH9SaIP62EY+ZFLGpnvaXMMAAA=",
+  "alt": "Album vườn hoa, trang đôi 8"
+ },
+ {
+  "id": "trang-2-09",
+  "original": "TRANG-2-09",
+  "chapter": "trang-2",
+  "width": 2400,
+  "height": 1800,
+  "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoQAAwAA4BaJZQCdAERHz1pXwZkAAD+9SK5Ks2tqwZSY0OzBVrNx0OqE7GPqXQXc5niITB7Ft/P6j1egJdEHaqMKmB4XTAmWul6toAA",
+  "alt": "Album vườn hoa, trang đôi 9"
+ },
+ {
+  "id": "trang-2-10",
+  "original": "TRANG-2-10",
+  "chapter": "trang-2",
+  "width": 2400,
+  "height": 1800,
+  "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAwAA4BaJZwAD5GtUhIunyAA/uq+A/HNfGc6qs/85kwM1Ggvv7ZCenO9uh3YNNRVjJOda3B6STkNJntz4mMJZUsH8DBU4QAAAA==",
+  "alt": "Album vườn hoa, trang đôi 10"
+ },
+ {
+  "id": "trang-2-11",
+  "original": "TRANG-2-11",
+  "chapter": "trang-2",
+  "width": 2400,
+  "height": 1800,
+  "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAQCdASoQAAwAA4BaJZwAD5MtSQV/AAD+YCll4/a+pspNOLUsSGiZhkPV3wj5VrXGoAEgiVjNUrxxuchTW4Zui9QR0ZyboV1xjRLE7Ei29W0xQUAAAA==",
+  "alt": "Album vườn hoa, trang đôi 11"
+ },
+ {
+  "id": "trang-2-12",
+  "original": "TRANG-2-12",
+  "chapter": "trang-2",
+  "width": 2400,
+  "height": 1800,
+  "lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACwAQCdASoQAAwAA4BaJZwAAuXortuAAP7rhckfXHwBIKf64OPPH8WTSCYn28UukJ5yYktdtOMsMSmxiCWAAAAA",
+  "alt": "Album vườn hoa, trang đôi 12"
+ },
+ {
+  "id": "phong-1",
+  "original": "PHONG-1",
+  "chapter": "anh-phong",
+  "width": 1600,
+  "height": 2400,
+  "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAwBACdASoQABgAPu1kqU2ppaQiMAgBMB2JQBUehDvfv1VhnnHI9GXshNAA/tNEs9Rfh3hmkBt+kZCYHBpGPr8FiAw9VCRaokdvigkbaSi7ENnFjZ8EkZKawkbgYtl/ZClscAypoLw7jRIwcWckc4khX/CUu6RhAAA=",
+  "alt": "Cô dâu và chú rể nắm tay nhau, nhìn thẳng về phía trước"
+ },
+ {
+  "id": "phong-2",
+  "original": "PHONG-2",
+  "chapter": "anh-phong",
+  "width": 1600,
+  "height": 2444,
+  "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADwAwCdASoQABgAPu1krU2ppaSiMAgBMB2JQBOgDSvx87v7T8XY1S7AAP74yY5U4xzh9KSQd+/O2Xe3vzFos1gdXK8yuE8BMYbAqDMVzhV/Id8NppSjCPciNEd9eCMNoTnkGFjVieXD1DUaFL95M/Ar7tIlWxPHZrjrI+o4AAA=",
+  "alt": "Cô dâu váy xoè trắng nắm tay chú rể vest be giữa vườn hoa"
+ },
+ {
+  "id": "ban-1",
+  "original": "BAN-1",
+  "chapter": "anh-phong",
+  "width": 1600,
+  "height": 2000,
+  "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAwBACdASoQABQAPu1iqU2ppaOiMAgBMB2JQBYdhC8/z9stcorfhcVvWMAA/uqOoP5Og/lNlKwOSk12UmEuYJG0PsWB6KfQGOjQp9105F4HpHTzklEIBphAsJdCyfTLWycIuc9ma3IgK+9rjNs7Zt/sSvN97A7renQKainPsk+AAA==",
+  "alt": "Cô dâu và chú rể ngồi tựa vào nhau giữa những khóm hoa"
+ },
+ {
+  "id": "ban-2",
+  "original": "BAN-2",
+  "chapter": "anh-phong",
+  "width": 1600,
+  "height": 2000,
+  "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwBACdASoQABQAPu1iqU2ppaQiMAgBMB2JQBOmUABoY27YMt/bR6G1fXAA/uqOoXGBxfRfzWkF/Od7buiD7BFh0JzB3cZwbhlsGuywpebiw53t6ZTaZQW4PmtAi1ZRzcy3d+g1vmbc0ujGwAA=",
+  "alt": "Cô dâu và chú rể nắm tay nhau đứng giữa vườn hoa hồng phấn"
+ },
+ {
+  "id": "han00046",
   "original": "HAN00046",
   "chapter": "rose",
-  "index": 1,
   "width": 1600,
   "height": 2400,
   "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAwBACdASoQABgAPu1iqk2ppaQiMAgBMB2JZQDImCPpqimq+VX85yA0cQAA/lmFeerwRo92QqB1tvNGPZBZywO+oEMG1Ohmfw1iDKXMYjqNpmM/TtQrSltll1PjPnBoRER+PkuquwaB43X06YXrxjBO8vcXgAAA",
   "alt": "Cô dâu đưa tay che miệng cười, chú rể đứng bên cạnh giơ tay khoe nhẫn cưới"
  },
  {
-  "id": "rose-02",
+  "id": "han00131",
   "original": "HAN00131",
   "chapter": "rose",
-  "index": 2,
   "width": 1600,
   "height": 2400,
   "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwAwCdASoQABgAPu1orU2ppqSiMAgBMB2JYwCdAGlfKNYuZKJCFywAAP74L+CSBBV4vKrJT58J/i7WlKfovYANcBos94N8odzR2M5u70YZCj1T6hF0TDRiz2WSDWhLaSRHzUCbcYhtELeuiWVriILoWc0k5AAA",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương I, ảnh 2"
+  "alt": "Cô dâu cầm bó hoa đứng giữa những khóm hoa hồng phấn"
  },
  {
-  "id": "rose-03",
+  "id": "han00154",
   "original": "HAN00154",
   "chapter": "rose",
-  "index": 3,
   "width": 1600,
   "height": 2400,
   "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABQBACdASoQABgAPu1iqk4ppaQiMAgBMB2JYwCdMoAKRrJGua6hQJfqW5QwAP74AuKc1PSNjoe33RbyD3MZVS3p2I4xL5or3ClXQqfhx6DBYx+HIgb9sn0+mODzQWfJA80UsmJB4CBgAAAA",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương I, ảnh 3"
+  "alt": "Cô dâu nghiêng người nhìn về phía trước giữa vườn hoa"
  },
  {
-  "id": "rose-04",
+  "id": "han00160",
   "original": "HAN00160",
   "chapter": "rose",
-  "index": 4,
   "width": 1600,
   "height": 2400,
   "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABQBACdASoQABgAPu1iqk2ppaQiMAgBMB2JYwCdMoAKRtq0/IdGhg3v+vxAAP74AuLhUXZbuo8Lkf2KJX8+rOO+zOkveVcUwT2L0GlGE2xZ453ltRG53dnPEkCzqDa498RbfkX5ZIzGgZo5wAA=",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương I, ảnh 4"
+  "alt": "Cô dâu nghiêng người ngoái lại giữa vườn hoa"
  },
  {
-  "id": "rose-05",
+  "id": "han00192",
   "original": "HAN00192",
   "chapter": "rose",
-  "index": 5,
   "width": 1600,
   "height": 2416,
   "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADQAwCdASoQABgAPu1kqU2ppaQiMAgBMB2JYwCsAGlgAaXJkUFjXagA/vos8xmwz+Un95u/rVWtmNcAdr7ObxrsNgjk3c3iTxJJQfucinQJw998kCCS8i38ZCvhMqffB+gmvF39EseaOXNR/nAAAA==",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương I, ảnh 5"
+  "alt": "Cô dâu ngoái nhìn qua vai, tay cầm bó hoa giữa vườn hoa"
  },
  {
-  "id": "rose-06",
+  "id": "han00205",
   "original": "HAN00205",
   "chapter": "rose",
-  "index": 6,
   "width": 1600,
   "height": 2400,
   "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAACQBACdASoQABgAPu1iqU2ppaQiMAgBMB2JYwCdMoC4AA5quUNSaJc95YzyAgAA/uqXF9bMYISeLmZzMSOM/CNsS4YtsKtTk8mwYiHpS1WumbD9NTiaOiTAxP9kXltnqwWE/SGzZdfD/OfgXXtb8Xk7tNRhgmZU3cDQaSA7AE6r5/mJVWaNYVBoaDuraaKswAA=",
   "alt": "Chân dung nghiêng của cô dâu với mái tóc buộc gợn sóng và váy cúp ngực màu ngà"
  },
  {
-  "id": "rose-07",
+  "id": "han00238",
   "original": "HAN00238",
   "chapter": "rose",
-  "index": 7,
   "width": 1600,
   "height": 2400,
   "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwCdAYv2tW2bP5VRSXmJHAAA/vmI/YbzxlKAAVU/xl/wOxiWiTzKPEg2AL/lD601z1yQd7IiAj6d+TOiq41ZL4+sSh7rMLtr/b1VQfqk5VLlXZPytxsZ1xewBNfmLzIRAAAA",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương I, ảnh 7"
+  "alt": "Cô dâu và chú rể nắm tay nhau giữa những khóm hoa hồng phấn"
  },
  {
-  "id": "rose-08",
+  "id": "han00256",
   "original": "HAN00256",
   "chapter": "rose",
-  "index": 8,
   "width": 1600,
   "height": 2400,
   "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAwBACdASoQABgAPu1iqk2ppaQiMAgBMB2JQBOmUAFI2pX7k8h2TkkePAAA/vq5X7074pVwfPdqUmd6LqpdU0LMOy3olDWORoiyeSaSkyWm2Ij/9nrccs0lYXUtGLAKf2ZlXtUp2E6TR+SY0TIbadBKZonGoVS2zlgAAA==",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương I, ảnh 8"
+  "alt": "Cô dâu nâng bó hoa, chú rể đứng bên cạnh giữa vườn hoa"
  },
  {
-  "id": "rose-09",
+  "id": "han00283",
   "original": "HAN00283",
   "chapter": "rose",
-  "index": 9,
   "width": 1600,
   "height": 2409,
   "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAQBACdASoQABgAPu1kqU4ppaOiMAgBMB2JQBUejSwCAzms+zv9hr7nYAD++iz24nYNZxHTCB3nQ1K2umk8srwJkblrv8ZF+tYoGS31me0IwXQ2o1bcuOSCQ+WqvpPHPnhCdfUimdTGvqUD2nCpcr9sE4sjNFQaElAAAA==",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương I, ảnh 9"
+  "alt": "Cô dâu giơ cao bó hoa, chú rể khoanh tay mỉm cười"
  },
  {
-  "id": "rose-10",
+  "id": "han00303",
   "original": "HAN00303",
   "chapter": "rose",
-  "index": 10,
   "width": 1600,
   "height": 2400,
   "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADwAwCdASoQABgAPu1kq04ppaQiMAgBMB2JQBOmUAFI0sRpqxpokEKAAP77O+Hb7/ZI3Ie99o9WCUVlE3vLdWhLpf4SeATEeVJ51KSqUdIxTomNRv5Gx1lWGRtamh9XHgckA0tmCF6nSJV28EknBKIlnLwsxwSqaeixVPeBQAA=",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương I, ảnh 10"
+  "alt": "Cô dâu nép vào vai chú rể giữa những khóm hoa hồng phấn"
  },
  {
-  "id": "rose-11",
+  "id": "han00422",
   "original": "HAN00422",
   "chapter": "rose",
-  "index": 11,
   "width": 1600,
   "height": 2400,
   "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwCo9CIAeflKSMdqdThj1ZWHWAD+36/ijwDt7wuWHjoOYSATYKS6qXU4liaejqSjnMgbg7+2JLhBkwuJl/X+XALLkx5y0bR46pRwFx20thUfEifTuIitfZ4IGMTIdo/PKWYCeToAAA==",
   "alt": "Cô dâu ôm bó hoa, chú rể đứng phía sau nghiêng đầu về phía cô dâu, nền kem trong studio"
  },
  {
-  "id": "rose-12",
+  "id": "han00534",
   "original": "HAN00534",
   "chapter": "rose",
-  "index": 12,
   "width": 1600,
   "height": 2400,
   "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAQBACdASoQABgAPu1mqk2ppaQiMAgBMB2JQBYdsWWb7ND9I+yZ77tnUAD+6nEgyMXVLPXSzYEetrOBVUrjrH9EizxHHBBChXKlskncEB77wAeeRDNStaHXt3+bPRy/dzFrN4PRTOAq52Z8s4uHhGLBVBcoE1LlqChXJMPhJ9EZzcyTcYc7gAAA",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương I, ảnh 12"
+  "alt": "Cô dâu ngắm bó hoa, chú rể ngồi bên cạnh nhìn cô dâu"
  },
  {
-  "id": "rose-13",
+  "id": "han00568",
   "original": "HAN00568",
   "chapter": "rose",
-  "index": 13,
   "width": 1600,
   "height": 2400,
   "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADQAwCdASoQABgAPu1kqk2ppaQiMAgBMB2JQBdgDSwwFmAq8YSZU4AA/vopArXeIfuTG4OdsIHKMg6gW5Hsa+i/2+SwKg2wjjYMIe1yGSBkyOtTsbzC3vQz1RGkw4m/WI0wtqNLaUEK1xgfgo569H272mgAAA==",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương I, ảnh 13"
+  "alt": "Cô dâu tựa vào chú rể, hai người ngồi giữa những khóm hoa"
  },
  {
-  "id": "rose-14",
+  "id": "han00583",
   "original": "HAN00583",
   "chapter": "rose",
-  "index": 14,
   "width": 1600,
   "height": 2400,
   "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABQBACdASoQABgAPu1iqU2ppaQiMAgBMB2JQBOgMY7b7Ute/v7EX6bu1w4AAP7qdonO+VsbSBB036/Kw+Yg0374N/6mdfbVlYG9lcBGCksKcyDU3dMijBrRj1Os4LPrLPrapgEgbnzjrMRaM/kDMlFUsJez9KjM2THtOetC5lj8wfA2e+XfE8t7GHFgDAAA",
   "alt": "Cô dâu và chú rể ngồi tựa vào nhau giữa những cành hoa, cùng mỉm cười"
  },
  {
-  "id": "rose-15",
+  "id": "han00707",
   "original": "HAN00707",
   "chapter": "rose",
-  "index": 15,
   "width": 1600,
   "height": 2431,
   "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBACdASoQABgAPu1Ct1apoqakGAEwHYljAKwAId/gA/PKv2yxSV07gAD+xUjdUQMfXwnbDxM2hKKDBOfavZ8FRTuRa6SqDhNixaVW9du0EsOFKl0XBuCmz3HpfPCklgpkWt/DE+BXUU86t0pZlSZebPnxQ7zb1JaD7q6AAAA=",
   "alt": "Chú rể nâng tay để cô dâu xoay một vòng như đang khiêu vũ giữa vườn hoa"
  },
  {
-  "id": "rose-16",
+  "id": "han00722",
   "original": "HAN00722",
   "chapter": "rose",
-  "index": 16,
   "width": 1600,
   "height": 2414,
   "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAABQBACdASoQABgAPu1krU2ppaSiMAgBMB2JQBOgDSwuUU3/QX0JfzenLEAAAP71PDyZJddv/a80hFUwvncxxz99HlPwvnlm6U98IpQUJjJGcfcyjH0buQYfDLMwfQRff7uNdL0aBvZiXZGtDT6ZlldW9+BFC+6UrHgIjMs6AAA=",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương I, ảnh 16"
+  "alt": "Cô dâu quay lưng xoay trong tay chú rể"
  },
  {
-  "id": "rose-17",
+  "id": "han00746",
   "original": "HAN00746",
   "chapter": "rose",
-  "index": 17,
   "width": 1600,
   "height": 2417,
   "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADwAwCdASoQABgAPu1yrU+pp6QiMAgBMB2JZQCw7GlftttEfOSW6jS4AP7z75MYiS0TxZjJPmWN4I+NTk7yhpFj9ozxgPZ9LdvjkWlSSEb0bjU5DOYw1M8uqdh1T0JnlnXXKkUBNQGGz7uNpYerrQTgAAA=",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương I, ảnh 17"
+  "alt": "Chú rể nắm tay cô dâu, hai người nhìn nhau qua những khóm hoa"
  },
  {
-  "id": "rose-18",
+  "id": "han00770",
   "original": "HAN00770",
   "chapter": "rose",
-  "index": 18,
   "width": 1600,
   "height": 2400,
   "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAwBACdASoQABgAPu1mqk2ppaQiMAgBMB2JYwCdAGlhsPBxqeCUSPyTavAA/vgEM4Pn3gHJjMEsZK+2H2+hVqNrvtbq/23/9kJyPaX1H7nQnKA/FMEfJ3GrydttoVq4G9gacMtQB4hP0Eq8nPepMAAA",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương I, ảnh 18"
+  "alt": "Chú rể đứng bắt chéo chân, tay cầm bó hoa"
  },
  {
-  "id": "rose-19",
+  "id": "han00791",
   "original": "HAN00791",
   "chapter": "rose",
-  "index": 19,
   "width": 1600,
   "height": 2400,
   "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQBACdASoQABgAPu1kq04ppaQiMAgBMB2JYwCdACHgJXZmMDAzTMiGAAD+3pPS6OYXaoe3op3bL5h3VDH7BpNLyTGtSlR0M+VbZO7Zsld6GxO57vFBRzdQMGD/15dnWk7coBttxAU6nRGcYswAAA==",
   "alt": "Chân dung chú rể trong bộ vest màu be, tay cầm bó hoa"
  },
  {
-  "id": "rose-20",
+  "id": "han00818",
   "original": "HAN00818",
   "chapter": "rose",
-  "index": 20,
   "width": 1600,
   "height": 2429,
   "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAwBACdASoQABgAPu1mq04ppaQiMAgBMB2JQBOgDSvfXibsRsb633w94gAA/vYp55n+fMhVJUOLdWAzwTvVhl6NgM77lMitjaWqBm4e15CcaFzZHGsss3GGh024KORQ21DCb+oWAcjagvmQRSqwEetJrcJUMLHmIvRetNKYAAA=",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương I, ảnh 20"
+  "alt": "Cô dâu và chú rể nhìn nhau dưới tấm voan mỏng giữa vườn hoa"
  },
  {
-  "id": "rose-21",
+  "id": "han00871",
   "original": "HAN00871",
   "chapter": "rose",
-  "index": 21,
   "width": 1600,
   "height": 2444,
   "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAACQAwCdASoQABgALrV2u12jqampiYC0SgCsAEf/qaf+kcBFMN6AAP7q0N+yvP7EDVOzNVl4qBYX+cUSvvrLGGK624a5tHzX1RhtpyDg6R6d5LzphcnJjXAVbH0wc6YGWPoPPPfVhFCIh6hQzG44qGOAAAA=",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương I, ảnh 21"
+  "alt": "Cô dâu váy xoè trắng nắm tay chú rể vest be giữa vườn hoa"
  },
  {
-  "id": "rose-22",
+  "id": "han00888",
   "original": "HAN00888",
   "chapter": "rose",
-  "index": 22,
   "width": 1600,
   "height": 2400,
   "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBACdASoQABgAPu1kqU4ppaOiMAgBMB2JQBUehDv8gRXCsT1Fn6McDAD+00S7s8qran6RC1dtQiHNiN264l8PmwdR0LN3x0mqbPdUZco8VVvMem3+my2H4m3CgzvEWHL91OUEa+7xuo9UDx8THALoRAAAAA==",
   "alt": "Cô dâu và chú rể nắm tay nhau đứng giữa những khóm hoa hồng phấn"
  },
  {
-  "id": "rose-23",
+  "id": "han00890",
   "original": "HAN00890",
   "chapter": "rose",
-  "index": 23,
   "width": 1600,
   "height": 2440,
   "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADQAwCdASoQABgAPu1kqk2ppaQiMAgBMB2JQBWABH231GdqEvYwUAAA/tSIO7I8EHBTE25Pion6g4ftdJMr5Klu333pD8OHARPJMWq44qGXTf2dc0ALH1Ar+ljvG0qkX/Xarn8ajdofi52shPBtTZ/SOD9RhAAA",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương I, ảnh 23"
+  "alt": "Cô dâu và chú rể đan tay vào nhau, cùng mỉm cười"
  },
  {
-  "id": "rose-24",
+  "id": "han00895",
   "original": "HAN00895",
   "chapter": "rose",
-  "index": 24,
   "width": 1600,
   "height": 2400,
   "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwCsAYwS7YSMye8/8CvBclsAAP7UiED5nhKmphVkprIjqCeEOGSwVXQSTSGBXF2VAeKQjvkR7Jn3+IrZVSv05Fgwu/ZuaHj4Szx+V1jYupce/4+tQESFSmoG2MhRQAA=",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương I, ảnh 24"
+  "alt": "Cô dâu váy xoè trắng đan tay cùng chú rể giữa vườn hoa"
  },
  {
-  "id": "rose-25",
+  "id": "han00940",
   "original": "HAN00940",
   "chapter": "rose",
-  "index": 25,
   "width": 1600,
   "height": 2416,
   "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAwBACdASoQABgAPu1orU6ppiSiMAgBMB2JQBWAMXrdsNA75jfHtwtsoAAA/tR480yNyd8u3qV3jWB454mzgyJE+d8DOle9XW676g50S2J0weGg89b6tqDKxvQ27fqrBe5fCbjKqBnwGfvmoolxVXtmQooAAA==",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương I, ảnh 25"
+  "alt": "Cô dâu váy xoè trắng cầm bó hoa đứng cạnh chú rể"
  },
  {
-  "id": "rose-26",
+  "id": "han09441",
   "original": "HAN09441",
   "chapter": "rose",
-  "index": 26,
   "width": 1600,
   "height": 2400,
   "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZQDImCB0oek9KqOYpAshskAA/FyeZ7BHxcAAAhnYCFa5TSGvWw4HtDF+aDEUQlyRLddqecblo5YwLEw/q7An3kvbj98LHXBaSbtR85vQDmYAAAA=",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương I, ảnh 26"
+  "alt": "Cô dâu tóc dài gợn sóng nắm tay chú rể trên nền xám"
  },
  {
-  "id": "rose-27",
+  "id": "han09538",
   "original": "HAN09538",
   "chapter": "rose",
-  "index": 27,
   "width": 1600,
   "height": 2400,
   "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAwBACdASoQABgAPu1iqU2ppaQiMAgBMB2JZQDDNCIhBq1cPzFyo9T03xAA/H9Fgt7biUq5b8BaX6u3N5iWIg+EIUV3K7Sldqhd1ajOiXFI3Uef1Q7vh1fsVOi06Vn9ltJ5XTdqdIhVbbfx3uhAAA==",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương I, ảnh 27"
+  "alt": "Cô dâu cúi nhìn bó hoa, chú rể ngắm nhìn cô dâu"
  },
  {
-  "id": "rose-28",
+  "id": "han09552",
   "original": "HAN09552",
   "chapter": "rose",
-  "index": 28,
   "width": 1600,
   "height": 2400,
   "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACwAwCdASoQABgAPu1mq04ppaQiMAgBMB2JZwAAUrQOxc8x1MfQAADaxQmanyYzR4h/cl+QsHaLm0ddEUiTmTZIQKTppxCLtShUCf3vYeyyzEGLCk+BbktoHAAAAA==",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương I, ảnh 28"
+  "alt": "Cô dâu váy xoè trắng đứng cạnh chú rể trên nền xám"
  },
  {
-  "id": "rose-29",
+  "id": "han09555",
   "original": "HAN09555",
   "chapter": "rose",
-  "index": 29,
   "width": 1600,
   "height": 2400,
   "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBACdASoQABgAPu1iqU2ppaQiMAgBMB2JZQAAWneEvieVqY+ZckOiIAD80pGQ4dXdL79h2MKT+L9YrTx5aBSEbQVAdi6bxOfkXxmzeMu9L0ehyYOlNmoxtADXmoDo+KvQ2iFRSn88BLuMFTjceP7KGoAAAA==",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương I, ảnh 29"
+  "alt": "Chú rể tựa trán vào tóc cô dâu trên nền xám"
  },
  {
-  "id": "rose-30",
+  "id": "han09669",
   "original": "HAN09669",
   "chapter": "rose",
-  "index": 30,
   "width": 1600,
   "height": 2400,
   "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZQC7AYv+3HlGHzHfORn08wpgAP4AmsDS3p70Q5X1Vd9Wduluhwfhdg3tLSsMPf3O5bCDEKE9tj0inHPDRaKU14Ewq+TlF5vEbzH6zuYmYFSVVZsCc8TAiR3B8jQLgHAz96+Zb2L3pUw1tPp5vYh3OSjqYYiGRxm39Vzi0adXJWOFitEDXip9+vW7KjfkDqaIVQ+ol7AgAA==",
   "alt": "Cô dâu và chú rể tựa má vào nhau, mỉm cười hạnh phúc bên bó hoa"
  },
  {
-  "id": "rose-31",
+  "id": "han09707",
   "original": "HAN09707",
   "chapter": "rose",
-  "index": 31,
   "width": 1600,
   "height": 2400,
   "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABQBACdASoQABgAPu1iqU2ppaQiMAgBMB2JZQDG9CPs1S/N+ADvOknlIgswAPzSjJUgmTFUAH5K/9YE+sMJZlrMJItkMxtPEiRrdvG6xVafJ/NAUTu51Zzk40PHuz1TxRlRegLpcwLO7bbbzbHXhIVDaYOiAAAA",
   "alt": "Cô dâu tóc dài gợn sóng ôm bó hoa đứng cạnh chú rể trên nền xám nhạt"
  },
  {
-  "id": "rose-32",
+  "id": "han09983",
   "original": "HAN09983",
   "chapter": "rose",
-  "index": 32,
   "width": 1600,
   "height": 2428,
   "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACwAwCdASoQABgAPu1iqk4ppaQiMAgBMB2JZwAAUoeZ4cQoeTs+AAD41iR9Adnjh7F64aRxj0LzCWpmxH/pGIEeRjvkTgvOGjKgrcoADSg7HWjyJSAAAA==",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương I, ảnh 32"
+  "alt": "Chú rể nâng tay để cô dâu xoay một vòng trên nền xám"
  },
  {
-  "id": "amory-01",
-  "original": "HIE02342",
-  "chapter": "amory",
-  "index": 1,
+  "id": "phong-bi-1",
+  "original": "PHONG-BI-1",
+  "chapter": "khung",
   "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYgCsAB7HgLjhhSyzet3b7XOUQAD+fqaKWP190UF3+0/JCnckLzUJsQjE7pPFS1q5PTRCv4kqLQLI4lU3xb1rSm7TvB1uZq8WrlT81VyPhJ4/Vy29J+IYVzSvYWdb7HhSzZ1YlGYVpeOe9UDX50XIh5G0eeUa37JFLrxjPGxRihkNWp2pjnS4AAA=",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 1"
+  "height": 2024,
+  "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADQAwCdASoQABQAPu1iqU2ppaOiMAgBMB2JYwCdACER2uk7FRaEMQQA/u1FtnBwAnrzFbLiqW3REXmfSfrEtnw7j5tmu7mRUBZXjZZkGJu58nMl58MRdrTJ8VKV/qLNiahtkVhpaRY78TcAAAA=",
+  "alt": "Cô dâu nâng bó hoa, chú rể đứng bên cạnh"
  },
  {
-  "id": "amory-02",
-  "original": "HIE02424",
-  "chapter": "amory",
-  "index": 2,
+  "id": "phong-bi-2",
+  "original": "PHONG-BI-2",
+  "chapter": "khung",
   "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAACQBACdASoQABgAPu1iqU2ppaQiMAgBMB2JYwC7AYxsxowJERPgJskQ29chbsAA/ux7srcQoQAtbrwCG64dO7h0Pkxj3PzZe83Xbg0UsVyM4+B0zMiTUwrzSenzfTTyUd5BAnthYNtwKaDVV16kt09bfpwwdQ+fOvuV6uaq9rghm+hjoUFQZRYmIKFTmGR/LYRJDeCHzunhEzFHgDTKXKoWSeyKIQYFgAA=",
-  "alt": "Chú rể nắm tay cô dâu dưới khung cửa vòm sắt hoa lớn ngập nắng"
+  "height": 2034,
+  "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADwAwCdASoQABQAPu1iqU2ppaOiMAgBMB2JYwCdMoACiEqv7luu8mkQAP7tYXA4tjkO7+n64Ox+XDVyzB9XE0UPPL4+lbTS53Gsfh4ohHg/DiaBQ5mvb47qqscORVw9A1GSWSRrMq1oWoZ7FgwSEFoAAAA=",
+  "alt": "Cô dâu giơ cao bó hoa, chú rể khoanh tay mỉm cười"
  },
  {
-  "id": "amory-03",
-  "original": "HIE02512",
-  "chapter": "amory",
-  "index": 3,
+  "id": "ghe-dai",
+  "original": "GHE-DAI",
+  "chapter": "khung",
   "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOmUAS4Apf7cITEmOg6PBsAAP7slKdeyP17Ben9AYmJ7/U7tNUg3dXnf1hZ3WEwhVUZpWXpYBvV1zOCA90UMScJDBYmCXFtMe/2+W5Jwbc6+6Iv1yMF/gdrX1NiEVvklo78kLncS5zKKZG3WcoDbCYYPvUNhZhulpL3qDLTBAg6SaR6TodK0jQAAA==",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 3"
+  "height": 2453,
+  "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADQAwCdASoQABkAPu1kqU2ppaQiMAgBMB2JQBOgAoNW+6QXPDwWO0AA/qiOTUtwF1e7yQ43BkNTH5UmvKYgmL6SgT2MI4GHf2pDg0gTS61Mr+GDoDhfdCJ6jM4D9AVrEDPtAQ+HTvOBVKdIWLNM1YSOGqyjHX5M9qkJs3ztnq9Yu0piLPUjhIK6qAA=",
+  "alt": "Cô dâu ngồi trên ghế dài, chú rể bên cạnh ngắm nhìn cô dâu"
  },
  {
-  "id": "amory-04",
-  "original": "HIE02546",
-  "chapter": "amory",
-  "index": 4,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOmUI4AAnot26goQjW8pNQAAP3hmgeVh0jWLeoCUVgIRp8DUfKEqqRNCe9DkuRnRp6p+5/FsM97jvbG22/X0HvhaXtaKuvVOLup1DkrD/w3W24y8yeIu0uuncwaW9rzsf0pPpoy2buu6cQ5dCEeuPIWV2LYFjG2dl2VYNyZ2QAA",
-  "alt": "Cô dâu nhắm mắt tựa vào vai chú rể, voan ren phủ trên tóc"
+  "id": "co-dau",
+  "original": "CO-DAU",
+  "chapter": "khung",
+  "width": 888,
+  "height": 1055,
+  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoQABMAPu1iqU2ppaOiMAgBMB2JZACdMoGv/gGa3QHQY1gNIAD9JMuI5RnSKDFYciO5pkR9wKyMa+of4kIP+jkclCSps/QR/jV94MKsXlnVv9Wgrlymld/jOuGEmqYzJb7dx3Xghresssq2FKWFQxDfn+AaAAAA",
+  "alt": "Chân dung cô dâu đội voan, tay cầm bó hoa trắng"
  },
  {
-  "id": "amory-05",
-  "original": "HIE02664",
-  "chapter": "amory",
-  "index": 5,
+  "id": "chu-re-3997",
+  "original": "CHU-RE-3997",
+  "chapter": "khung",
   "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBYkqAASQv0e1UzLhClTAAD67/+l+0JH7cLX8px7/9ntsoj694of8fjTsD8CCKLwh/RZHs7QhfBvryNR+QYWnm6CV/0U9RFRV+D4FYeiHOx1qCaMvM2Ooa15Vf7cNMguvLLy1ZHT+qj6w4ZFApW4AAA=",
-  "alt": "Cô dâu khẽ chạm má chú rể, hai người nhìn nhau dưới tấm voan ren"
- },
- {
-  "id": "amory-06",
-  "original": "HIE02686",
-  "chapter": "amory",
-  "index": 6,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwCw7YzGk2ALe5aaJ7c9gSMDgAD+vou5QL/Blx4UzJPULSo+3To1HTu0vAJKNN+qAp/CzvUFBl96Hglt3dy019k4qrjP8sMoZDrLS3Dzjh2BlP1kn85/aTN3cEHwyQsD4D+rac7/gyVaKLM42it/DsgO361WJp8fRBpID1JljdPT2AK08PRSzTarVxbz8R4ufZ+B0I4ykgTzBnuCV4AA",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 6"
- },
- {
-  "id": "amory-07",
-  "original": "HIE02699",
-  "chapter": "amory",
-  "index": 7,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQAB8h0HAr49esdj1kmfpwcS0AAD+8tkYVsWwMQXUeiMS2SBQZ8BtAs4P09c5fQW+UO9RoqVo6Z9cWc++HbftmCOYT68S/pzihIaU/Gwl4AfnNxhMC3W1ylMaYT66AC8ovPNub+lWDwmeNCebCRlwuRfnhVCalhNAAA==",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 7"
- },
- {
-  "id": "amory-08",
-  "original": "HIE02704",
-  "chapter": "amory",
-  "index": 8,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYgCdMoMljD99N8CDuU7BLRwA/roM/zQxDUHePFd+jfxrd3KB9Z/DxRGFkK6BiBFQKv0HAT5G5zTMeTGvSoNH7eXdROW8CU1xDvqN78Y/t+M0Z8ZUvC/5uWZmHDGn7pn8zNX87r+ui8AIPKGYcTbKkMcZfqhlt1L/Lmllui0Sj/I1OKMDY+ubnAA=",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 8"
- },
- {
-  "id": "amory-09",
-  "original": "HIE02740",
-  "chapter": "amory",
-  "index": 9,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOmUGUnJ/AUetsX00RmJhu8WAD2pA6kwYyG1g4RNLkNRgJEex7Yi84XB4ba+8uHmhZ7tJ7BatSpwT5oxNFhZXo7nt2w41kP98WcTfvXmxxyY3N5wy8DqRH9RX6VEH8TlLfcAyzZkFKRSadLVe44irr+Os0q/AOEQ5KWHrYKMwL85z/EvlhvUiDgAA==",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 9"
- },
- {
-  "id": "amory-10",
-  "original": "HIE02874",
-  "chapter": "amory",
-  "index": 10,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwCw7CE7pidk77i0Y0xdgAD+W9bd5KdX39BnNF4U4YhSqVaDUWbHsQ+nvrIC6Gumjompn3Ie/kf8PR7QuKmwfqdtDfefqspOoiCD407eH0GLrhq5ix5ZuR063h/mx3tfINAO+IDzSt/ZtJeJvxdyje/hKiuETX0DecrVqkOLtDscp3FA/Jw2DWv3UoFg4AA=",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 10"
- },
- {
-  "id": "amory-11",
-  "original": "HIE02963",
-  "chapter": "amory",
-  "index": 11,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZQDCgYxOykda3SMRl8tm0VAA/peUiu9MHQhgX8v0FZuh+WG+XH+5BALYZxSJtgOOgDoJIS4s47WeRxUMsvRtSLVP85HxnABa4YwOUSHFe9d4PN+vmKfM5bjsG+h4SYS07wiH5/d/t51UbCNsm3MnJpY3EMWA9gh5hlAQujExeMzZyXgINIDc3QzgRzXB/moUkh573Z2ThIzaxEAAAA==",
-  "alt": "Tà voan dài tung bay khi cô dâu và chú rể đứng trước khung cửa vòm"
- },
- {
-  "id": "amory-12",
-  "original": "HIE03025",
-  "chapter": "amory",
-  "index": 12,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAABwBACdASoQABgAPu1kq04ppaQiMAgBMB2JQBOmUAS0orUjDRGA5V7rPllQgADOPkHIwy50b/z9e8MLIjFY05T5t+8CCb+IohAxkO/oVbDwHSB3gT7lRSwxr+a3kGopbFZmIjgIQDhBcZ1/1z/xiH4KI+NYcs/AHlvXcLOGzvMfw36UT4OC6kqsdLnLsvzlMqadHiwqAAA=",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 12"
- },
- {
-  "id": "amory-13",
-  "original": "HIE03072",
-  "chapter": "amory",
-  "index": 13,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBACdASoQABgAPu1oqk6ppiQiMAgBMB2JYwC7AGlfzmyUQ6BdCGFCAAD+/ezwvCJ4DiZV/7s7dnr8+wqJFdee96Bd97K34YlaeTFh17GklaVyoQuTTHmsMpHIFctBKbsaA26Rjjye6FOcfnu/ORzX1I3UJEpQAAA=",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 13"
- },
- {
-  "id": "amory-14",
-  "original": "HIE03087",
-  "chapter": "amory",
-  "index": 14,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAwBACdASoQABgAPu1iqk2ppaQiMAgBMB2JYwCdMoCBAAadQrD04egEkEAA/u6Bom6cR36t5yGaU+rcvxI6DP+oqIt6Wrd/X1fyglGIgq+CeRxFwwa3hsF9xHWnU4nxW1ITBiNZkDydRi6euwmfSEtmLWTKUKAA",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 14"
- },
- {
-  "id": "amory-15",
-  "original": "HIE03104",
-  "chapter": "amory",
-  "index": 15,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAwCdASoQABgAPu1oqk6ppiQiMAgBMB2JZQCo9CHfwoVUUbmwvRwAAP7xMj5ysu6IbYj/1QXE79saR/OPde/5d98qXZ/1GzPPsHVdHMs4a9jyuysUO7ggDiN3/UwAAAA=",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 15"
- },
- {
-  "id": "amory-16",
-  "original": "HIE03109",
-  "chapter": "amory",
-  "index": 16,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAQBACdASoQABgAPu1kqk4ppaQiMAgBMB2JYgCdAB6S3w122mfaTlSLEAD+74H+/H+myeQ0oDiw/z4nN9Vw1eNPJtNjUe8xmi9IF7i/WU5s5287OLjVtySJb1c3d6A/U58EJR3Il7x8QySs6jhdVzAemPO2Lt2KEQAAAA==",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 16"
- },
- {
-  "id": "amory-17",
-  "original": "HIE03237",
-  "chapter": "amory",
-  "index": 17,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADQAwCdASoQABgAPu1kq04ppaQiMAgBMB2JQBOmUAFInvGsCE2P3QAA/vyoprWmIzrbn/TjZZwfzQPKDoW6rfGAP/AHaK/OGA3k2n8/+8xN92adUW/gZi9XVRWu+apPNRbm12D8HRoRU4NaPnIuYbXJSgyG1qoUAAA=",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 17"
- },
- {
-  "id": "amory-18",
-  "original": "HIE03247",
-  "chapter": "amory",
-  "index": 18,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAwBACdASoQABgAPu1kq04ppaQiMAgBMB2JQBOgBDKkoHfIpBqqgm3BlgAA/tBJxz6hYCLXxYOPkylhCHOLpPySkRcFbvOZE9h+3ERhkNVkJ3cxEwgI+AxE0msMWPk/sr2qX5sVwncSn71ngI2iMjSFzPD7lMspczR7suhCe4R/2aZX3XWCuNsc4FW+ehB0BxAAAA==",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 18"
- },
- {
-  "id": "amory-19",
-  "original": "HIE03253",
-  "chapter": "amory",
-  "index": 19,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOgBDdV41yM351YzOgAAP7QF+CH1E4qlFDvYE2xBUOobe1CAUbSMCf3lWbaQ+yCaXUByc7H+90dzBkUgldfF+OGS6cz79WYABYY3Jrooq7G9MKiwpi6xft4AdeJ8/b8NHcJZWfau7ZpQczJoxuN8AA=",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 19"
- },
- {
-  "id": "amory-20",
-  "original": "HIE03266",
-  "chapter": "amory",
-  "index": 20,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JQBYdggvJ6qtt2BRZAiAA/PywpZYeOD5Yh2eL+u7NEbuH3yYHSuZu2SZKh6S8irXuQGyzgc842TmVePoKZBsOgGYNH54CZxpAyDKZ8b5+Q8CbQrywdlb0UZzFckeHp6sI2FVh2NVnr2NqRyfA2vNveoWOZkUeN95DEz8ZRQhbJhk7hIHAAA==",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 20"
- },
- {
-  "id": "amory-21",
-  "original": "HIE03355",
-  "chapter": "amory",
-  "index": 21,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAQBACdASoQABgAPu1orU6ppiSiMAgBMB2JYwCdAGlfBYXHd109aXArgAD++2mod+Hqf0RRPyTaMNYlxFqHMg+lW+Y7vAEgMk4EOsLEP+0D97J2IRabFoBOGLw9xg9BNac+R8NivarWg926U6PWMjdJaAaGldwZry4qpsvGaAAAAA==",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 21"
- },
- {
-  "id": "amory-22",
-  "original": "HIE03485",
-  "chapter": "amory",
-  "index": 22,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAwCdASoQABgAPu1Ct1apoqakGAEwHYllAMTYaF8zjLmk94bVmwAA/v0Dy+mhJk8AyDyDfKgNJvj9aoFhZsD3BrfAZnNo/Tq8LvZ6wtcbaJmGcZl/WM0YGjsAAA==",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 22"
- },
- {
-  "id": "amory-23",
-  "original": "HIE03510",
-  "chapter": "amory",
-  "index": 23,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAACQAwCdASoQABgAPu1Ct1apoqakGAEwHYljAABc6MN6lUOb655QAP70HN2KvXylMJGz/cUymwmVAk0GHGs2PJ9OQb8ymkAm8X64HcW/7MCbzqbIhliwveUbV8eLyuWHefgzSfZyn1TQAA==",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 23"
- },
- {
-  "id": "amory-24",
-  "original": "HIE03558",
-  "chapter": "amory",
-  "index": 24,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoQABgAPu1kqk4ppaQiMAgBMB2JQAALfYACEtgunh6zSG4miAD+9CCrVQiM+kAFAcGpcGym2Md9nfSJVGOjYVzmMgsn3J77ZQe8pGvyeqsfwLGGxcrXOImlxVM6kIvCrhm/0HDhhhP4kfZtntBqHoFwcmHV9AAA",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 24"
- },
- {
-  "id": "amory-25",
-  "original": "HIE03698",
-  "chapter": "amory",
-  "index": 25,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JQAALfVZ5si/U9bq1M0AA/vQgfRHPOb06EuksG4+a2GJHoPhIUvG/9CDR52RUppNQeFP3TgkNW6Kul+j60bfoYR48fNQ2Vpj973V/sKNCQU7g6c1gszrym9/pqAAA",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 25"
- },
- {
-  "id": "amory-26",
-  "original": "HIE03710",
-  "chapter": "amory",
-  "index": 26,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQBACdASoQABgAPu1mq04ppaQiMAgBMB2JZQC7MoAKRqySPYCa084n8IOgAP7+bUDKto2OnrPeNjyUOdZYGl9f0DOyWc5ad9tar8W/fvMxv/fskwhSpcxyKs7b0OabiytegAAA",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 26"
- },
- {
-  "id": "amory-27",
-  "original": "HIE03729",
-  "chapter": "amory",
-  "index": 27,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADQAwCdASoQABgAPu1iqk2ppaQiMAgBMB2JZQABHuqm2of9iCeFzaAA/v5txDrzkCO2KbJ6rb3AJ1NUF1Mtcm45/S3k4kNj7qJfyXHK3ooSGWeP7iDQeLG3O6Hf5zMOkwIzAAAA",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 27"
- },
- {
-  "id": "amory-28",
-  "original": "HIE03751",
-  "chapter": "amory",
-  "index": 28,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBWABDucHSFDfGgaDSFiHQAA/vQjClO9Nh6MbvFyrngXfQZEeC57uUYENBJJu0wfupXQyU/EFBeJmchZLf5o/cHDZUXkFS5WHmz/uLjBfsiPRW7WdsP/qpnglZl7obRD5rRUg9PZKsn7RpTPSWPTyE10J/gbWTiX9B/usIgCEESIAAA=",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 28"
- },
- {
-  "id": "amory-29",
-  "original": "HIE03805",
-  "chapter": "amory",
-  "index": 29,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAwCdASoQABgAPu1krU6ppaSiMAgBMB2JQAB8fsy+KmsWdr1rAHWgAP7+Ffx9Pkh4wZI+2rWmg2yo+Zn9OQ2ssHociVe10ZvqCHAxSFAZWMxcOmnSTuaY0kFBFQAA",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 29"
- },
- {
-  "id": "amory-30",
-  "original": "HIE03871",
-  "chapter": "amory",
-  "index": 30,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAACwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZACdMoMYA0dxiw3MVmtyQ7BGt1mAAOGRGENO9YKzvEi0rsxwMpQu3A8KooJDHU+kUwIR6vvZFii5Uy6FrIagRttC1YdZ//bCL1Niag5gnP6WVuHdlzJ0hTfU15aM1Y03XtWiQ+6PMH85P38U90EuI+/1ruB1RSKXLU+0dgQQ9uwMkjuH8wA8obzamcZ2cAA=",
-  "alt": "Đôi tay chú rể ôm lấy cô dâu, nhẫn cưới lấp lánh trên nền váy ren"
- },
- {
-  "id": "amory-31",
-  "original": "HIE03875",
-  "chapter": "amory",
-  "index": 31,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZACdMoR3ACxoz1q9ryRJtZlQRMAA/n1EtGPdU04XMrEbkfAWlMeoze3Y7RLk1MpR1miRJX0YgxC8NrVeDT32oxHSvtgYHuy+aNcTa6KRJWYjA2LuEL7ccJo6WAE53eAAAA==",
-  "alt": "Cô dâu và chú rể cùng bước lên cầu thang dưới hành lang vòm"
- },
- {
-  "id": "amory-32",
-  "original": "HIE03917",
-  "chapter": "amory",
-  "index": 32,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQBACdASoQABgAPu1orU2ppqSiMAgBMB2JYwCdACIA38wIq1d0s+mlAAD+8Q2ICATYphWz+yB2/me1mLSL0Y+RgIT8cJS2+0MZur4LXtIGAS/JD4BBE1Dxxm+vOhW5vABgAA==",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 32"
- },
- {
-  "id": "amory-33",
-  "original": "HIE03970",
-  "chapter": "amory",
-  "index": 33,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoQABgAPu1iqk2ppaQiMAgBMB2JYwCdACHhT3MiAVfJu0QAAP7s5w+HtMRPY+ClYZTcz7oMkRAlV+4QYj6eULeD8d47x7o3HvIhQWKMCFtBj7E6YwXEniqaj/ugAA==",
-  "alt": "Đôi giày cưới đính đá, ba chiếc nhẫn và những cành lan trắng"
- },
- {
-  "id": "amory-34",
-  "original": "HIE03982",
-  "chapter": "amory",
-  "index": 34,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOmUABwf+RzDL1yvtEl3j7wAP7ZiOfIssGG9d3bGHzayTY04apZqHrLw9GG1cKsfY8y3fUjO4HGS11EpZMaV7AxX8r7lqNVR8oOUTmFsLowiesAAA==",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 34"
- },
- {
-  "id": "amory-35",
-  "original": "HIE03997",
-  "chapter": "amory",
-  "index": 35,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZQAAW3ZPnFI69AlILTkms8AA/upU5NN76em/pg4vyWeV/C8KNXfiN9/5CvUiWII/2kPeBCyxlCy9VUdcPDhuWTENcE/s0a+dU5RlgJncVL6bnDJdnK2dcgoVHGGLuXobDie9nXWVwnijvYKJUAAA",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 35"
- },
- {
-  "id": "amory-36",
-  "original": "HIE03999",
-  "chapter": "amory",
-  "index": 36,
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JZwC7ACHfh/TFnkPe3VWAAP7ymEc2LlD73USdlq6l24qVQ3GQ5+6C4u2uSSH1reAAAA==",
-  "alt": "Ảnh cưới Tuấn & Linh — Chương II, ảnh 36"
+  "height": 1901,
+  "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAABQBACdASoQABMAPu1iqU2ppaOiMAgBMB2JQBdmUFeAAbHhi88PUH4bRyMAAP7gZDSXGoN+yz64fnK94LXFHPT2iBf8g8T5J8+/wjz7TwLnU/KyfwuFW69NlJB8gfLJBcqUTMtUlpoiDIqNgj8e6mlx7qaQylxg4XAAAA==",
+  "alt": "Chú rể vest đen cài cúc áo, đứng trước ô cửa sổ hoa sắt"
  }
 ]

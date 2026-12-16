@@ -1,7 +1,7 @@
 // Đưa trang lên GitHub Pages: build với đường dẫn gốc /<tên-repo>/, rồi đẩy thư mục dist/
 // lên nhánh gh-pages của repo `origin`. Chạy: npm run deploy
 import { execSync } from 'node:child_process';
-import { writeFileSync } from 'node:fs';
+import { cpSync, existsSync, writeFileSync } from 'node:fs';
 
 const run = (cmd, opts = {}) => execSync(cmd, { stdio: 'inherit', ...opts });
 const out = (cmd) => execSync(cmd, { encoding: 'utf8' }).trim();
@@ -11,6 +11,8 @@ const repo = remote.replace(/\.git$/, '').split('/').pop();
 console.log(`Build cho GitHub Pages: /${repo}/`);
 
 run('npm run build', { env: { ...process.env, BASE_PATH: `/${repo}/` } });
+// Hai mẫu cũ ở /vow/ và /nau/ giữ nguyên dạng đã build (chỉ chạy đúng với đường dẫn /our-wedding/). Xoá thư mục ban-cu để bỏ.
+if (existsSync('ban-cu')) cpSync('ban-cu', 'dist', { recursive: true, force: false });
 writeFileSync('dist/.nojekyll', ''); // để GitHub Pages không xử lý file bằng Jekyll
 
 const git = (args) => run(`git ${args}`, { cwd: 'dist' });

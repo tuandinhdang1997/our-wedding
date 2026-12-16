@@ -2,29 +2,26 @@ import { useEffect, useMemo, useState } from 'react';
 import { red } from '../config/do';
 import { hasGifts, mainEvent, wedding } from '../config/wedding';
 import { vnDate } from '../lib/dates';
+import { useLockScroll } from '../lib/hooks';
 import { useMusic } from '../lib/music';
+import { photosOf } from '../lib/photos';
 import { Album } from '../vow/Album';
 import { GiftBox } from '../vow/GiftBox';
 import { readGuest } from '../vow/guest';
 import { LinkMaker } from '../vow/LinkMaker';
 import { MusicButton } from '../vow/parts';
 import { Img, Missing, useReveal } from '../vow/ui';
+import { Cover } from './Cover';
 import { Art, Count, Form, Petals, Slider, Wishes, artUrl, at, k } from './parts';
+
+/** Khung ảnh trượt: toàn bộ ảnh Rose và ảnh cung điện, xen kẽ hai bộ. */
+const GALLERY = (() => {
+  const [rose, palace] = [photosOf('rose'), photosOf('cung-dien')].map((l) => l.map((p) => p.original));
+  return rose.flatMap((k, i) => (palace[i] ? [k, palace[i]] : [k])); // Rose nhiều ảnh hơn nên duyệt theo Rose
+})();
 
 const DAYS = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];
 const wait = (s: number) => ({ transitionDelay: `${s}s` });
-/** Vị trí 9 ảnh nhỏ: x, y, bề rộng, góc nghiêng (khung rộng 420). */
-const AROUND = [
-  [12, 34, 92, -8],
-  [113, 8, 96, 4],
-  [217, 26, 92, -5],
-  [317, 4, 92, 8],
-  [322, 152, 86, 10],
-  [16, 580, 90, -9],
-  [112, 664, 96, 5],
-  [216, 682, 92, -6],
-  [316, 656, 92, 7],
-];
 const nb = (t: string) => t.replace(/(hội|tiệc) (nghị|cưới)/gi, '$1 $2');
 
 export function App() {
@@ -33,7 +30,10 @@ export function App() {
   const [view, setView] = useState<null | 'album' | 'gift'>(null);
   // Công cụ tạo link cho từng khách: mở <địa chỉ trang>#tao-link
   const [maker, setMaker] = useState(() => location.hash === '#tao-link');
-  const ref = useReveal(!maker);
+  // 'on': phong bì đang đóng · 'out': đang mở ra · 'off': đã vào thiệp
+  const [cover, setCover] = useState<'on' | 'out' | 'off'>(red.cover && !maker ? 'on' : 'off');
+  const ref = useReveal(!maker && cover !== 'on');
+  useLockScroll(cover === 'on');
 
   useEffect(() => {
     const pop = () => setView(null); // nút Back của điện thoại chỉ đóng lớp phủ
@@ -41,7 +41,7 @@ export function App() {
     return () => removeEventListener('popstate', pop);
   }, []);
   useEffect(() => {
-    // Trình duyệt chỉ cho phát nhạc sau cú bấm đầu tiên của khách
+    // Trình duyệt chỉ cho phát nhạc sau cú bấm đầu tiên của khách, thường chính là cú bấm mở phong bì
     const first = (e: MouseEvent) => {
       if (!(e.target as Element).closest('.mus')) music.begin();
       removeEventListener('click', first, true);
@@ -51,6 +51,10 @@ export function App() {
     // chỉ gắn một lần
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+  const openCover = () => {
+    setCover('out');
+    setTimeout(() => setCover('off'), 1100);
+  };
 
   const show = (v: 'album' | 'gift') => {
     history.pushState({ v }, '');
@@ -75,8 +79,13 @@ export function App() {
   // Bảy ngày quanh ngày cưới, ngày cưới nằm giữa
   const week = d ? Array.from({ length: 7 }, (_, i) => new Date(Date.UTC(+d.yyyy, +d.mm - 1, +d.dd + i - 3, 12))) : [];
 
+  // Chia đều các mục trên sợi dây dài 276; bốn mục thì cách nhau 92 như mẫu gốc
+  const steps = Math.max(1, red.timeline.length - 1);
+  const gap = Math.min(120, 276 / steps);
+  const first = 165 + (276 - gap * steps) / 2;
+
   return (
-    <div className="wrap rd" ref={ref} style={{ backgroundImage: artUrl('paper') }}>
+    <div className={`wrap rd ${cover === 'on' ? 'hold' : ''}`} ref={ref} style={{ backgroundImage: artUrl('paper') }}>
       <main>
         {/* 1 — Phong bì mở ra */}
         <section className="sec do-open">
@@ -208,7 +217,7 @@ export function App() {
 
         {/* 4 — Where love begins */}
         <section className="sec do-where">
-          <Img k={red.where.wide} wide={red.where.wide} always sizes="(min-width: 900px) 420px, 100vw" className="fill" />
+          <Img k={red.where.photo} sizes="(min-width: 900px) 420px, 100vw" className="fill" />
           <div className="fill do-where-sh" />
           <h2>
             <span className="de a right">Where</span>
@@ -225,7 +234,7 @@ export function App() {
             </h2>
             <i className="do-line" />
             {red.timeline.map((t, i) => {
-              const y = 165 + i * 92;
+              const y = first + i * gap;
               const l = i % 2 === 0;
               return (
                 <div key={t.label} className={`do-tl a ${l ? 'l' : 'r'}`} style={{ top: k(y), ...wait(i * 0.12) }}>
@@ -289,29 +298,24 @@ export function App() {
             <Art n="flower-right" style={at(-15, 377, 114)} />
           </div>
           <div className="do-us">
-            {red.around.map((key, i) => {
-              const [x, y, w, r] = AROUND[i];
-              return (
-                <div key={key} className="e do-mini a" style={{ ...at(x, y, w, w * 1.27), rotate: `${r}deg`, ...wait((i % 4) * 0.1) }}>
-                  <Img k={key} sizes="(min-width: 900px) 110px, 26vw" position="50% 35%" />
-                </div>
-              );
-            })}
-            <Art n="lily" style={{ ...at(206, 168, 118), transform: 'matrix(-0.883, 0.469, 0.469, 0.883, 0, 0)' }} />
-            <div className="e a spin-r" style={at(11, 196, 235, 259)}>
+            <h2 className="sr">Our story</h2>
+            <Art n="our-story" className="a" style={at(80, 36, 244)} />
+            <p className="do-tale a">{red.story}</p>
+            <Art n="lily" style={{ ...at(303, 290, 174), transform: 'rotate(-28deg) scaleX(-1)' }} />
+            <div className="e a spin-r" style={at(11, 331, 235, 259)}>
               <Art n="pola-l" style={{ inset: 0, width: '100%' }} />
               <Img k={red.bride} sizes="(min-width: 900px) 180px, 45vw" className="e" position="50% 25%" style={{ ...at(34, 28, 165, 196), rotate: '-10deg' }} />
             </div>
-            <div className="e a spin-l" style={at(162, 390, 235, 260)}>
+            <div className="e a spin-l" style={at(162, 525, 235, 260)}>
               <Art n="pola-r" style={{ inset: 0, width: '100%' }} />
               <Img k={red.groom} sizes="(min-width: 900px) 180px, 45vw" className="e" position="50% 30%" style={{ ...at(35, 29, 167, 198), rotate: '9deg' }} />
             </div>
-            <Art n="seal" style={at(199, 375, 64)} />
-            <p className="e do-who a" style={at(229, 290, 180)}>
+            <Art n="seal" style={at(199, 510, 64)} />
+            <p className="e do-who a" style={at(229, 417, 180)}>
               <span className="ht">Cô dâu</span>
               <span className="bg">{bride.name}</span>
             </p>
-            <p className="e do-who a" style={at(-7, 480, 180)}>
+            <p className="e do-who a" style={at(-7, 621, 180)}>
               <span className="ht">Chú rể</span>
               <span className="bg">{groom.name}</span>
             </p>
@@ -320,7 +324,7 @@ export function App() {
 
         {/* 7 — Album */}
         <section className="sec do-gal">
-          <Slider keys={red.gallery} onOpen={() => show('album')} />
+          <Slider keys={GALLERY} onOpen={() => show('album')} />
         </section>
 
         {/* 8 — Xác nhận */}
@@ -337,7 +341,7 @@ export function App() {
             <div className="e a pull" style={at(29, 129, 366, 272)}>
               <Art n="card-photo" style={{ inset: 0, width: '100%' }} />
               <Img k={red.thanks} wide={red.thanks} always sizes="(min-width: 900px) 350px, 90vw" className="e do-bw" position="50% 80%" style={at(10, 6, 345, 248)} />
-              <p className="e c ec" style={{ top: k(144), fontSize: k(27), color: '#fff' }}>
+              <p className="e c ec" style={{ top: k(144), fontSize: k(27), color: '#fff', textShadow: '0 0 12px rgb(0 0 0 / 0.75), 0 1px 3px rgb(0 0 0 / 0.6)' }}>
                 Thank you!
               </p>
             </div>
@@ -352,6 +356,7 @@ export function App() {
       </main>
 
       <MusicButton />
+      {cover !== 'off' && <Cover guest={guest} date={d ? `${d.dd}.${d.mm}.${d.yyyy}` : ''} leaving={cover === 'out'} onOpen={openCover} />}
       {view === 'album' && <Album onClose={hide} />}
       {view === 'gift' && <GiftBox onClose={hide} />}
     </div>

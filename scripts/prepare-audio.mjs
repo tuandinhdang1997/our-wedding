@@ -8,11 +8,7 @@ import { fileURLToPath } from 'node:url';
 const APP = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SRC = path.resolve(APP, '..', 'Music');
 const OUT = path.join(APP, 'public', 'music');
-const TRACKS = [
-  { match: /thousand years/i, out: 'a-thousand-years.mp3' },
-  { match: /beauty and the beast/i, out: 'beauty-and-the-beast.mp3' },
-  { match: /so close/i, out: 'so-close.mp3' },
-];
+const TRACKS = [{ match: /i think they call this love/i, out: 'i-think-they-call-this-love.mp3' }];
 
 await fs.mkdir(OUT, { recursive: true });
 const files = await fs.readdir(SRC);

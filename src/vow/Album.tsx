@@ -1,9 +1,27 @@
 import { useEffect, useRef, useState } from 'react';
-import { photos } from '../lib/photos';
+import { photosOf, type Photo } from '../lib/photos';
 import { Close, Img, Overlay } from './ui';
 
-// Xếp như các trang album: 1 ảnh lớn + 2 ảnh nhỏ, rồi 2 ảnh bằng nhau, rồi đảo bên.
+/** Hai chương: các trang album in (giữ nguyên thiết kế), ảnh phóng, rồi tới ảnh lẻ của bộ đó. */
+const CHAPTERS = [
+  { no: 'Chương I', title: 'Trong cung điện', pages: photosOf('trang-1'), prints: [], photos: photosOf('cung-dien') },
+  { no: 'Chương II', title: 'Giữa vườn hoa', pages: photosOf('trang-2'), prints: photosOf('anh-phong'), photos: photosOf('rose') },
+];
+const photos: Photo[] = CHAPTERS.flatMap((c) => [...c.pages, ...c.prints, ...c.photos]);
+
+// Điện thoại: 1 ảnh lớn + 2 ảnh nhỏ, rồi 2 ảnh bằng nhau, rồi đảo bên; hết vòng thì lặp lại.
 const PATTERN = ['big', '', '', 'half', 'half', 'big r', '', '', 'half', 'half'];
+/** Phần dư sau các vòng đủ 10 ảnh phải tự kín hàng: 0, 3, 5, 8 thì theo PATTERN, số khác thì dùng cặp hoặc bộ ba. */
+const TAIL: Record<number, string[]> = { 1: ['full'], 2: ['half', 'half'], 4: Array(4).fill('half'), 6: Array(6).fill(''), 7: [...PATTERN.slice(0, 3), ...Array(4).fill('half')], 9: Array(9).fill('') };
+const cell = (i: number, n: number) => {
+  const full = n - (n % 10);
+  return i >= full && TAIL[n % 10] ? TAIL[n % 10][i - full] : PATTERN[i % 10];
+};
+
+// Máy tính: lưới 6 cột, BIG to gấp đôi (4 ô), WIDE nằm ngang (2 ô; số % là vị trí cắt theo chiều dọc).
+// Mỗi chương phải có tổng số ô chia hết cho 6 thì hàng cuối mới kín: cung điện 48 ô, vườn hoa 54 ô.
+const BIG = new Set(['HIE02342', 'HIE02546', 'HIE02686', 'HIE03025', 'HIE03355', 'HIE03751', 'HAN00046', 'HAN00205', 'HAN00422', 'HAN00707', 'HAN00871', 'HAN09538', 'HAN09669']);
+const WIDE: Record<string, number> = { HIE02874: 88, HIE02963: 94, HAN00568: 74 };
 
 function Lightbox({ i, set, onClose }: { i: number; set: (i: number) => void; onClose: () => void }) {
   const x0 = useRef<number | null>(null);
@@ -49,18 +67,43 @@ function Lightbox({ i, set, onClose }: { i: number; set: (i: number) => void; on
 
 export function Album({ onClose }: { onClose: () => void }) {
   const [at, setAt] = useState<number | null>(null);
+  const open = (p: Photo) => setAt(photos.indexOf(p));
   return (
     <>
       <Overlay label="Album ảnh cưới" className="al" onClose={onClose}>
         <div className="al-in">
           <h2 className="s1">Our album</h2>
-          <div className="al-g">
-            {photos.map((p, i) => (
-              <button key={p.id} type="button" className={PATTERN[i % PATTERN.length]} onClick={() => setAt(i)} aria-label={`Phóng to: ${p.alt}`}>
-                <Img k={p.original} sizes="(min-width: 900px) 34vw, 66vw" position="50% 45%" />
-              </button>
-            ))}
-          </div>
+          {CHAPTERS.map((c) => (
+            <section key={c.no}>
+              <h3>
+                <small>{c.no}</small>
+                {c.title}
+              </h3>
+              <div className="al-p">
+                {c.pages.map((p) => (
+                  <button key={p.id} type="button" style={{ aspectRatio: `${p.width} / ${p.height}` }} onClick={() => open(p)} aria-label={`Phóng to: ${p.alt}`}>
+                    <Img k={p.original} sizes="(min-width: 900px) 46vw, 94vw" />
+                  </button>
+                ))}
+              </div>
+              {c.prints.length > 0 && (
+                <div className="al-f">
+                  {c.prints.map((p) => (
+                    <button key={p.id} type="button" onClick={() => open(p)} aria-label={`Phóng to: ${p.alt}`}>
+                      <Img k={p.original} sizes="(min-width: 900px) 23vw, 47vw" position="50% 60%" />
+                    </button>
+                  ))}
+                </div>
+              )}
+              <div className="al-g">
+                {c.photos.map((p, i) => (
+                  <button key={p.id} type="button" className={`${cell(i, c.photos.length)}${BIG.has(p.original) ? ' xl' : ''}${WIDE[p.original] ? ' ls' : ''}`} onClick={() => open(p)} aria-label={`Phóng to: ${p.alt}`}>
+                    <Img k={p.original} sizes="(min-width: 900px) 34vw, 66vw" position={`50% ${WIDE[p.original] ?? 45}%`} />
+                  </button>
+                ))}
+              </div>
+            </section>
+          ))}
           <button type="button" className="more" onClick={onClose}>
             ← Quay lại thiệp
           </button>

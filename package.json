@@ -11,30 +11,23 @@
     "images:wide": "node scripts/wide-crops.mjs",
     "audio": "node scripts/prepare-audio.mjs",
     "do:assets": "node scripts/do-assets.mjs",
-    "ornaments": "node scripts/ornaments/make.mjs",
     "deploy": "node scripts/deploy.mjs"
   },
   "dependencies": {
-    "@fontsource/be-vietnam-pro": "^5.3.0",
     "@fontsource/cormorant": "^5.3.1",
-    "@fontsource/cormorant-garamond": "^5.3.0",
-    "@fontsource/great-vibes": "^5.3.0",
     "@fontsource/lora": "^5.3.1",
     "@fontsource/monsieur-la-doulaise": "^5.3.1",
     "@fontsource/oranienbaum": "^5.3.1",
     "@fontsource/pinyon-script": "^5.3.1",
     "@fontsource/prata": "^5.3.1",
-    "framer-motion": "^14.14.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.5",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
     "sharp": "^0.35.6",
-    "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
     "vite": "^8.4.1"
   }

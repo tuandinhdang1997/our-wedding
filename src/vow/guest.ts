@@ -1,4 +1,4 @@
-// Link riêng cho từng khách: /vow/#k-<mã>. Mã là tên khách (UTF-8 → base64url) kèm 2 ký tự
+// Link riêng cho từng khách: /#k-<mã>. Mã là tên khách (UTF-8 → base64url) kèm 2 ký tự
 // kiểm tra, nên link bị cắt cụt hay gõ sai sẽ hiện "Quý khách" thay vì một cái tên vô nghĩa.
 const A = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
 

@@ -3,7 +3,7 @@ import { copy } from '../lib/gift';
 import { guestLink } from './guest';
 import { artUrl } from './ui';
 
-/** Công cụ cho cô dâu chú rể: mở /vow/#tao-link, dán danh sách khách, lấy link riêng từng người. */
+/** Công cụ cho cô dâu chú rể: mở /#tao-link, dán danh sách khách, lấy link riêng từng người. */
 export function LinkMaker({ onBack }: { onBack: () => void }) {
   const [text, setText] = useState('');
   const [done, setDone] = useState('');

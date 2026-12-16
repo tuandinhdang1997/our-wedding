@@ -1,11 +1,11 @@
 // =============================================================================
-//  THÔNG TIN THIỆP CƯỚI — chỉ cần sửa file này.
+//  THÔNG TIN THIỆP CƯỚI NHÀ TRAI. Thiệp nhà gái là dự án riêng (../wedding-nha-gai).
+//  Lịch trong ngày, ảnh và lời Our story: sửa trong do.ts.
 //
 //  • Ô nào để chuỗi rỗng "" sẽ hiện thành  [CẦN ĐIỀN: …]  trên trang
 //    (khi chạy `npm run dev` các ô này được tô vàng cho dễ thấy).
 //  • Ngày giờ ghi theo giờ Việt Nam, dạng "2026-12-20T10:00:00+07:00".
 //    Ngày âm lịch và thứ trong tuần được tính tự động, không cần gõ.
-//  • Ảnh tham chiếu theo tên file gốc (ví dụ "HAN00791", "HIE02424").
 // =============================================================================
 
 export type WeddingEvent = {
@@ -25,8 +25,6 @@ export type WeddingEvent = {
   // Lễ đã qua (giờ bắt đầu + thời lượng < hiện tại) vẫn hiện trên thiệp, kèm nhãn "Đã diễn ra".
 };
 
-export type StoryItem = { photo: string; date: string; title: string; text: string };
-
 export type GiftAccount = {
   label: string;
   bankName: string;
@@ -44,13 +42,11 @@ export const wedding = {
       name: 'Đăng Tuấn',
       fullName: 'Đinh Đăng Tuấn',
       title: '', // không dùng — để trống thì không hiện
-      photo: 'HAN00791',
     },
     bride: {
       name: 'Khánh Linh',
       fullName: 'Nguyễn Thị Khánh Linh',
       title: '', // không dùng — để trống thì không hiện
-      photo: 'HAN00205',
     },
     short: 'Tuấn & Linh',
   },
@@ -63,29 +59,10 @@ export const wedding = {
 
   events: [
     {
-      id: 'dam-ngo',
-      title: 'Lễ Dạm Ngõ',
-      host: 'Tại tư gia Nhà Gái',
-      start: '2026-11-29T10:30:00+07:00',
-      durationHours: 4,
-      venue: 'Tư gia Nhà Gái',
-      address: 'Quỳnh Lưu, Nghệ An',
-      mapUrl: '', // không dùng
-    },
-    {
-      id: 'an-hoi',
-      title: 'Lễ Ăn Hỏi & Xin Dâu',
-      host: 'Trân trọng kính mời',
-      start: '2026-12-27T10:00:00+07:00',
-      durationHours: 4,
-      venue: 'Trung tâm Tổ chức Sự kiện Thành Lộc',
-      address: 'Đường Phạm Văn Đồng, phường Hoàng Mai, Nghệ An',
-      mapUrl: 'https://www.google.com/maps/place/Trung+t%C3%A2m+h%E1%BB%99i+ngh%E1%BB%8B+v%C3%A0+s%E1%BB%B1+ki%E1%BB%87n+Th%C3%A0nh+L%E1%BB%99c/@19.2580514,105.7162124,774m/data=!3m1!1e3!4m10!1m2!2m1!1zdHJ1bmcgdMOibSB04buVIGNo4bupYyBz4buxIGtp4buHbiB0aMOgbmggbOG7mWM!3m6!1s0x3137750c7021561f:0xd37d35f3c3dbcf8d!8m2!3d19.257471!4d105.7167571!15sCi90cnVuZyB0w6JtIHThu5UgY2jhu6ljIHPhu7Ega2nhu4duIHRow6BuaCBs4buZY1oxIi90cnVuZyB0w6JtIHThu5UgY2jhu6ljIHPhu7Ega2nhu4duIHRow6BuaCBs4buZY5IBCnJlc3RhdXJhbnSaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnhuTlU1WGRGRlZWa3BXVjBWYU5GZHJaSEJVUjFJMldqSTFUbHB1WXhBQuABAPoBBAgAEB0!16s%2Fg%2F11qld_4n06!5m1!1e1?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D',
-    },
-    {
       id: 'cuoi',
       title: 'Lễ Cưới',
       host: 'Trân trọng kính mời',
+      // Giờ làm lễ. Khách được đón từ 10:15, xem timeline trong do.ts.
       start: '2027-01-17T11:00:00+07:00',
       durationHours: 4,
       venue: 'Trung tâm Tiệc cưới & Hội Nghị Mipec Palace - Tây Sơn',
@@ -94,14 +71,6 @@ export const wedding = {
       main: true,
     },
   ] satisfies WeddingEvent[] as WeddingEvent[],
-
-  // Câu chuyện tình yêu — Claude viết từ ý của cô dâu chú rể, sửa tuỳ ý.
-  story: [
-    { photo: 'HAN00046', date: 'Một mùa Trung thu', title: 'Lần đầu gặp gỡ', text: 'Buổi hẹn đầu tiên là một buổi xem phim ở Vincom Nguyễn Chí Thanh, cùng bó hồng 99 bông anh mang đến. Bộ phim hôm ấy có lẽ đã quên, nhưng nụ cười của em khi nhận bó hoa thì anh nhớ mãi.' },
-    { photo: 'HAN00707', date: 'Từng ngày, từng mùa', title: 'Những ngày bên nhau', text: 'Có hôm em dỗi, có hôm em đòi quà, có hôm em quạo, rồi lại bắt anh đưa đi shopping. Anh chiều tất cả, vì hạnh phúc giản dị nhất là được ở bên em trong từng điều nhỏ bé ấy.' },
-    { photo: 'HIE02546', date: '29 · 11 · 2026', title: 'Lời hứa trọn đời', text: 'Ngày hai gia đình ngồi lại bên nhau trong lễ dạm ngõ, lời hứa của hai đứa trở thành lời hứa trước cả hai bên nội ngoại. Từ đây, chúng mình không chỉ có nhau, mà còn có thêm một gia đình để thương.' },
-    { photo: 'HIE03875', date: '17 · 01 · 2027', title: 'Về chung một nhà', text: 'Sau tất cả những mùa thương ấy, chúng mình chọn nắm tay nhau về chung một nhà. Phần đẹp nhất của câu chuyện, chúng mình mong được viết tiếp cùng lời chúc phúc của những người thân yêu.' },
-  ] satisfies StoryItem[] as StoryItem[],
 
   gifts: [
     { label: 'Mừng cưới chú rể', bankName: '', accountName: '', accountNumber: '', vietqrBankId: '', qrImage: '' },
@@ -115,10 +84,9 @@ export const wedding = {
     deadline: '',
   },
 
+  /** Một bài thì lặp đi lặp lại; thêm bài thì phát lần lượt. */
   music: [
-    { title: 'A Thousand Years', artist: 'Christina Perri', src: '/music/a-thousand-years.mp3' },
-    { title: 'Beauty and the Beast', artist: 'Ariana Grande & John Legend', src: '/music/beauty-and-the-beast.mp3' },
-    { title: 'So Close', artist: 'Jon McLaughlin — Enchanted', src: '/music/so-close.mp3' },
+    { title: 'I Think They Call This Love', artist: 'Elliot James Reay', src: '/music/i-think-they-call-this-love.mp3' },
   ],
 };
 

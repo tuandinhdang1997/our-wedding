@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type CSSProperties, type FormEvent } from 'react';
-import { wedding } from '../config/wedding';
+import { mainEvent, wedding } from '../config/wedding';
 import { connected, loadWishes, send, type Wish } from '../lib/api';
+import { vnDate } from '../lib/dates';
 import { useNow } from '../lib/hooks';
 import { Img } from '../vow/ui';
 
@@ -138,6 +139,10 @@ export function Slider({ keys, onOpen }: { keys: string[]; onOpen: () => void })
   );
 }
 
+/** Ghi kèm ngày lễ, ví dụ "Nhà Trai (17/01)": Google Sheet dùng chung với thiệp nhà gái. */
+const day = vnDate(mainEvent().start);
+const DAY = day ? ` (${day.dd}/${day.mm})` : '';
+
 export function Form({ guest, gift }: { guest: string | null; gift?: () => void }) {
   const [status, setStatus] = useState<'idle' | 'sending' | 'done' | 'error'>('idle');
   const [coming, setComing] = useState('');
@@ -182,12 +187,12 @@ export function Form({ guest, gift }: { guest: string | null; gift?: () => void 
             <option value="Rất tiếc, không thể">Xin lỗi, tôi bận rồi!</option>
           </select>
           {!coming.startsWith('Rất') && <input name="guests" type="number" min={1} max={10} inputMode="numeric" placeholder="Số lượng tham dự cùng?" aria-label="Số lượng tham dự" />}
-          <select name="side" defaultValue="" aria-label="Bạn là khách mời của ai?">
+          <select name="side" defaultValue={`Nhà Trai${DAY}`} aria-label="Bạn là khách mời của ai?">
             <option value="" disabled>
               Bạn là khách mời của ai?
             </option>
-            <option value="Nhà Gái">Khách mời cô dâu</option>
-            <option value="Nhà Trai">Khách mời chú rể</option>
+            <option value={`Nhà Gái${DAY}`}>Khách mời cô dâu</option>
+            <option value={`Nhà Trai${DAY}`}>Khách mời chú rể</option>
           </select>
           <input name="website" className="sr" tabIndex={-1} autoComplete="off" aria-hidden="true" />
           <button type="submit" className="do-btn" disabled={!connected || status === 'sending'}>

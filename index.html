@@ -16,6 +16,13 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
+    <!-- Phong bì đóng là thứ khách thấy đầu tiên: tải trước -->
+    <link rel="preload" href="/do/env-closed.webp" as="image" fetchpriority="high" />
+    <link rel="preload" href="/do/seal.webp" as="image" />
+    <link rel="preload" href="/do/flower-right.webp" as="image" />
+    <link rel="preload" href="/do/flower-left.webp" as="image" />
+    <link rel="preload" href="/do/font/hastegi.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/do/font/hoatay.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   </head>

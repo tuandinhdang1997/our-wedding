@@ -15,7 +15,7 @@ export const box = (x: number, y: number, w: number, h?: number): CSSProperties 
 
 type ImgProps = { k: string; /** Bản cắt ngang cho máy tính, phải có trong src/data/wide.json. */ wide?: string; /** Dùng bản ngang ở cả điện thoại (khung ảnh nằm ngang). */ always?: boolean; sizes: string; className?: string; style?: CSSProperties; position?: string; eager?: boolean; alt?: string; onClick?: () => void };
 
-const WIDE = `${import.meta.env.BASE_URL}images/wide/`;
+const WIDE = `${import.meta.env.BASE_URL}images/ngang/`;
 const wideSet = (k: string, f: string) => [1440, 2400].map((w) => `${WIDE}${k}-${w}.${f} ${w}w`).join(', ');
 
 export function Img({ k, wide, always, sizes, className = '', style, position, eager, alt, onClick }: ImgProps) {
