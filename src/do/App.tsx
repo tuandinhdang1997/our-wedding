@@ -4,7 +4,6 @@ import { hasGifts, mainEvent, wedding } from '../config/wedding';
 import { vnDate } from '../lib/dates';
 import { useLockScroll } from '../lib/hooks';
 import { useMusic } from '../lib/music';
-import { photosOf } from '../lib/photos';
 import { Album } from '../vow/Album';
 import { GiftBox } from '../vow/GiftBox';
 import { readGuest } from '../vow/guest';
@@ -13,12 +12,6 @@ import { MusicButton } from '../vow/parts';
 import { Img, Missing, useReveal } from '../vow/ui';
 import { Cover } from './Cover';
 import { Art, Count, Form, Petals, Slider, Wishes, artUrl, at, k } from './parts';
-
-/** Khung ảnh trượt: toàn bộ ảnh Rose và ảnh cung điện, xen kẽ hai bộ. */
-const GALLERY = (() => {
-  const [rose, palace] = [photosOf('rose'), photosOf('cung-dien')].map((l) => l.map((p) => p.original));
-  return rose.flatMap((k, i) => (palace[i] ? [k, palace[i]] : [k])); // Rose nhiều ảnh hơn nên duyệt theo Rose
-})();
 
 const DAYS = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];
 const wait = (s: number) => ({ transitionDelay: `${s}s` });
@@ -324,7 +317,7 @@ export function App() {
 
         {/* 7 — Album */}
         <section className="sec do-gal">
-          <Slider keys={GALLERY} onOpen={() => show('album')} />
+          <Slider keys={red.slider} onOpen={() => show('album')} />
         </section>
 
         {/* 8 — Xác nhận */}

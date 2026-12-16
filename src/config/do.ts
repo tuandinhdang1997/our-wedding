@@ -32,5 +32,12 @@ export const red = {
   bride: 'CO-DAU',
   groom: 'CHU-RE-3997',
 
+  /** Khung ảnh trượt: ảnh tiêu biểu, hết Lâu đài rồi mới tới Hoa. Bấm vào ảnh đang hiện thì mở album đầy đủ. */
+  slider: [
+    // Lâu đài
+    'HIE02342', 'HIE02424', 'HIE02512', 'HIE03871', 'HIE02546', 'HIE02874', 'HIE02963', 'HIE03510', 'HIE03710', 'HIE03805', 'HIE03751',
+    // Hoa
+    'HAN00238', 'HAN00422', 'HAN00303', 'HAN00568', 'HAN00583', 'HAN00871',
+  ],
   thanks: 'HIE03510',
 };

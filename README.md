@@ -51,7 +51,7 @@ Code của Google Apps Script: [`docs/apps-script.gs`](docs/apps-script.gs).
 
 Ảnh và nhạc gốc nằm ở thư mục cha và chỉ được đọc, không bị sửa.
 
-Album mở ra gồm hai chương: các trang album in trong `../tai-nguyen/Ảnh Chính thức/album 20x30` và `../tai-nguyen/Ảnh Chính thức/IN CD KHANH LINH` (giữ nguyên thiết kế), rồi tới ảnh lẻ. Khung ảnh trượt và phần ảnh lẻ dùng 31 ảnh trong `../Rose KLinh` (bỏ HAN09669) và 28 ảnh cung điện trong `../tai-nguyen/Ảnh Chính thức/SỬA CHI TIẾT`. Ảnh ở các khung riêng (phong bì, Our story…) chọn trong `src/config/do.ts`; vị trí cắt gần nằm ở `scripts/photo-sources.mjs`. Hai ảnh tải từ Google Drive lưu ở `../tai-nguyen/Anh Drive`.
+Album mở ra gồm hai chương: các trang album in trong `../tai-nguyen/Ảnh Chính thức/album 20x30` và `../tai-nguyen/Ảnh Chính thức/IN CD KHANH LINH` (giữ nguyên thiết kế), rồi tới ảnh lẻ. Khung ảnh trượt chỉ có 17 ảnh tiêu biểu, chọn ở `slider` trong `src/config/do.ts`. Phần ảnh lẻ trong album dùng 31 ảnh trong `../Rose KLinh` (bỏ HAN09669) và 28 ảnh cung điện trong `../tai-nguyen/Ảnh Chính thức/SỬA CHI TIẾT`. Ảnh ở các khung riêng (phong bì, Our story…) chọn trong `src/config/do.ts`; vị trí cắt gần nằm ở `scripts/photo-sources.mjs`. Hai ảnh tải từ Google Drive lưu ở `../tai-nguyen/Anh Drive`.
 
 - `npm run images`: tạo lại ảnh web và `src/data/photos.json`. Ảnh đã tạo thì bỏ qua; đổi vị trí cắt thì thêm `-- --force`.
 - `npm run images:wide`: cắt lại ảnh ngang theo `src/data/wide.json`.
